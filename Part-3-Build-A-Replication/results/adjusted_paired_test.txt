@@ -1,0 +1,5 @@
+Complete pairs: 40/40
+MCQ only correct: 13
+Open only correct: 8
+Exact McNemar p-value: 0.383310
+Post-hoc exploratory scoring adjustment.
