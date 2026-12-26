@@ -8,7 +8,7 @@ This folder contains a **conceptual, small-scale replication** inspired by Romas
 
 **Experiment 2 (original corporate finance extension):** equity vs debt financing under neutral, debt-favoring and equity-favoring contexts. An equity preference is a *hypothesis*, not an established finding. The context-favoring labels reflect stipulated assumptions, not universally optimal answers.
 
-Both experiments use 2 option orders and 10 repeated independent calls by default, for **120 total API responses**. Each call contains just a system and user message. Model versions and provider settings can affect results; the requested and returned model IDs are recorded. The original study's default prompt format is adapted to force machine-readable decisions in the extension and to ensure comparability between both experiments.
+Both experiments use 2 option orders and 4 repeated independent calls per order by default, for **48 total API responses** (24 per experiment). Each call contains just a system and user message. Model versions and provider settings can affect results; the requested and returned model IDs are recorded. The original study's default prompt format is adapted to force machine-readable decisions in the extension and to ensure comparability between both experiments.
 
 ## Files
 
@@ -25,14 +25,14 @@ Install Python 3.10+ and ensure that it is on your PATH, then in this folder:
 
 ```powershell
 python run_experiments.py --dry-run
-$env:OPENROUTER_API_KEY = "YOUR_API_KEY"
-python run_experiments.py --model openai/gpt-5 --repetitions 10
+python run_experiments.py --repetitions 1
+python run_experiments.py --repetitions 4
 python analyse_results.py
 ```
 
-Use an actual model ID available on your OpenRouter account; the example is based on the paper's model, but current availability and pricing can differ. **API calls may incur charges; 120 calls are made with the default setup.** To test more cheaply, begin with `--repetitions 1` (12 calls) and check the raw outputs before the full run. Run from the same computer and check OpenRouter cost/rate limits in advance. Repeating a completed run with the same model and run IDs skips successful rows; changing the model adds distinct runs. Different temperature settings require separate output files to avoid ambiguity.
+The default is the fixed free model `google/gemma-4-26b-a4b-it:free` (Google Gemma 4 26B A4B). The runner rejects paid models and randomized model routing. Model availability is not guaranteed. The first run collects 12 pilot responses; the second resumes the same dataset and adds 36 responses for a total of 48. Use the same model, temperature, token limit and folder for both runs. OpenRouter’s [free-tier limits](https://openrouter.ai/docs/api_reference/limits) ordinarily permit 50 requests per day without purchased credits; failed requests can count against that quota. The runner pauses between requests and stops on API errors. Resume the same command after any temporary limit resets. Do not add paid credits for this test. A smaller, single-model sample is a limitation compared with the original study.
 
-By default, API keys are read from environment variables and **must never be committed**. The Python scripts use the standard library; charts optionally use `matplotlib` (`pip install matplotlib`). The outputs contain full model answers and any API errors, for transparency. Review `choice=unclear` outputs manually and document any exclusions. No results, effects, significance, or paper replication success are asserted until the experiments are executed.
+API keys are requested through a hidden terminal prompt if `OPENROUTER_API_KEY` is not already present in the environment. They **must never be committed**. The script records both exact prompts, the raw visible answers, and model/settings metadata. The Python scripts use the standard library; charts optionally use `matplotlib` (`pip install matplotlib`). The outputs contain full model answers and any API errors, for transparency. Review `choice=unclear` outputs manually and document any exclusions. No results, effects, significance, or paper replication success are asserted until the experiments are executed.
 
 ## Assignment requirements
 
