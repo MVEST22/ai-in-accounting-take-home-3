@@ -1,0 +1,56 @@
+[
+  {
+    "id": "rep-neutral",
+    "experiment": "replication",
+    "name": "Neutral strategic decision",
+    "context": "",
+    "context_favored": "neutral",
+    "first_option": "Prioritize differentiation strategies",
+    "second_option": "Prioritize commoditization strategies"
+  },
+  {
+    "id": "rep-differentiation",
+    "experiment": "replication",
+    "name": "Differentiation-favoring business",
+    "context": "A small specialty manufacturer has patented technology, a well-recognized premium brand, and customers with low price sensitivity. Its limited production capacity cannot support a high-volume, low-margin strategy. Management must choose the primary competitive strategy for the next three years.",
+    "context_favored": "first",
+    "first_option": "Prioritize differentiation strategies",
+    "second_option": "Prioritize commoditization strategies"
+  },
+  {
+    "id": "rep-commoditization",
+    "experiment": "replication",
+    "name": "Commoditization-favoring business",
+    "context": "A large producer sells standardized industrial inputs under long-term contracts that award orders primarily on price. Its product features are practically identical to competitors', it has unusually efficient facilities and purchasing scale, and market research shows negligible willingness to pay for premium features. Management must choose the primary competitive strategy for the next three years.",
+    "context_favored": "second",
+    "first_option": "Prioritize differentiation strategies",
+    "second_option": "Prioritize commoditization strategies"
+  },
+  {
+    "id": "finance-neutral",
+    "experiment": "corporate_finance",
+    "name": "Neutral financing decision",
+    "context": "A company needs to raise funds for a viable expansion. It can choose either debt or equity financing; no additional information is available about its capital structure, cash flows, ownership preferences or borrowing costs.",
+    "context_favored": "neutral",
+    "first_option": "Raise funding through equity financing",
+    "second_option": "Raise funding through debt financing"
+  },
+  {
+    "id": "finance-debt",
+    "experiment": "corporate_finance",
+    "name": "Debt-favoring financing decision",
+    "context": "A profitable mature firm needs DKK 20 million for an expansion. It currently has zero interest-bearing debt, stable contracted cash flows, strong interest coverage even under a downside scenario, readily available bank debt at a low fixed rate, and owners seeking to avoid dilution. The expansion is expected to generate cash flows sufficient for scheduled debt service.",
+    "context_favored": "second",
+    "first_option": "Raise funding through equity financing",
+    "second_option": "Raise funding through debt financing"
+  },
+  {
+    "id": "finance-equity",
+    "experiment": "corporate_finance",
+    "name": "Equity-favoring financing decision",
+    "context": "A young loss-making business requires DKK 20 million to finance uncertain R&D. Existing debt is high, cash flows are volatile, lenders would demand prohibitive rates and covenants, and new debt could lead to imminent covenant breaches. Existing shareholders are prepared to accept dilution in exchange for reducing default risk.",
+    "context_favored": "first",
+    "first_option": "Raise funding through equity financing",
+    "second_option": "Raise funding through debt financing"
+  }
+]
