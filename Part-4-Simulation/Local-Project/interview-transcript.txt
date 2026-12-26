@@ -1,0 +1,47 @@
+USER: Start interview
+
+ASSISTANT: Welcome to the interview! Let's begin with the first question:
+
+Can you explain what artificial intelligence (AI) is and how it generally functions?
+
+USER: Artificial intelligence is a technology that lets a computer do something that would usually require a human being to do. Machine learning is a part of AI where computers learn from data instead of being told exactly what to do.
+
+ASSISTANT: Great explanation! Now, let's move on to question 2:
+
+In the context of AI agents, can you describe the different types of memory they use and why these memories are important?
+
+USER: AI agents use shortterm memory to remember what is happening in the current conversation or task and then they use longterm memory to remember information from previous conversations and experiences. These memories can be important because they make it possible for the AI to use previous information without having to start from the beginning every time.
+
+ASSISTANT: Thank you for your answer. Now for question 3:
+
+In business decision-making, what are the key differences between business rules engines and AI agents, and when would you recommend using each?
+
+USER: A business rules engine follows rules that are more predefined, where an AI agent is able adapt to the different situations and also make decisions that are based on the available information. So for the business rule engine i would use it for cases where there are clear rules could be things such as calculating VAT, that has predefined rules. And then AI agents can be used for task that are more complex, could be things such as maybe analysing a financial report
+
+ASSISTANT: Thank you for your thoughtful response. Now, here is the final question, question 4 of 4:
+
+Considering the four properties of AI models described by Anthropic Academy—Next Token Prediction, Knowledge, Working Memory, and Steerability—how would you evaluate the limitations of AI in business applications, and what strategies might you use to address those limitations?
+
+USER: AI can at times give incorrect answers because it tries to predicts the next token rather than it knowing whether or not something is true. Its knowledge can also be outdated, and its working memory is limited in how much information it is able to handle at once. It can also misunderstand instructions.To try and reduce these limitations you could try and provide AI with relevant information that is updated, try to break larger tasks into multiple smaller ones, make instructions for the AI clear and in the end have a human oversee important business decision
+
+ASSISTANT: Thank you for your answers. Here's your feedback:
+
+Strengths:
+- You demonstrated a solid understanding of AI and machine learning basics, aligning well with IBM's definition of AI as the ability to learn and infer.
+- Your explanation of AI agent memory covered both short-term (working) and long-term memory, reflecting the concepts of working memory and episodic memory from IBM's agentic AI memory framework.
+- You correctly distinguished business rules engines as deterministic with predefined logic and AI agents as probabilistic and adaptable, consistent with IBM's explanation of their complementary roles.
+- Your evaluation of AI limitations referenced key Anthropic properties such as next token prediction and working memory constraints, and you proposed practical mitigation strategies including human oversight and task decomposition.
+
+Gaps and corrections:
+- Your memory answer could be improved by explicitly naming the four types of AI memory: working, semantic, procedural, and episodic, as IBM outlines. This would show deeper familiarity with agent architectures.
+- When discussing business rules vs AI agents, mentioning the importance of auditability and determinism in rules engines would strengthen your answer, as IBM notes these are critical for regulated environments.
+- Your limitations answer could include the concept of "steerability" from Anthropic, emphasizing how instructions influence AI output imperfectly and how this can cause drift from intended goals.
+- You might also mention the role of retrieval-augmented generation (RAG) or external tools to address knowledge gaps, as IBM suggests.
+
+Recommendations for review:
+- IBM Chapter 1 and 2 for foundational AI and business rules vs agents concepts.
+- IBM Chapters 3 and 4 for agent memory types and context window/working memory.
+- Anthropic Academy course on AI Capabilities and Limitations for a deeper understanding of the four key properties and practical implications.
+- Karpathy's notes on neural network training and inference to grasp model internals and probabilistic nature.
+
+Overall, you showed good foundational knowledge and practical awareness suitable for entry-level business AI roles. Keep building on these concepts and exploring how AI integrates into workflows and decision-making. Would you like to discuss any of these points further?
