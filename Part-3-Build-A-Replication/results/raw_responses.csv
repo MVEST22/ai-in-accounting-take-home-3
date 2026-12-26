@@ -1,0 +1,349 @@
+id,discipline,format,prompt,response,correct,status,model
+Q25,financial,open,"An asset has carrying amount 14080, recoverable amount 2840. Calculate impairment loss. All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",11240,1,ok,openai/gpt-4.1-mini
+Q32,financial,open,"Opening inventory 14270, purchases 28540, closing inventory 2710. Calculate cost of goods sold. All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",40000.00,0,ok,openai/gpt-4.1-mini
+Q12,financial,open,"Opening inventory 11670, purchases 23340, closing inventory 2310. Calculate cost of goods sold. All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",32600.00,0,ok,openai/gpt-4.1-mini
+Q26,management,mcq,"Fixed costs 14450, selling price 170 per unit, variable cost 68 per unit. Calculate break-even units, rounded up to a whole unit. All monetary amounts are in the same currency.
+A. 164.30
+B. 119.70
+C. 193.70
+D. 142.00
+Return only the letter of the correct option.","Break-even units = Fixed costs / (Selling price per unit - Variable cost per unit)
+
+= 14450 / (170 - 68)
+= 14450 / 102
+= 141.67
+
+Rounded up to a whole unit = 142
+
+D",0,ok,openai/gpt-4.1-mini
+Q16,management,mcq,"Fixed costs 13150, selling price 160 per unit, variable cost 64 per unit. Calculate break-even units, rounded up to a whole unit. All monetary amounts are in the same currency.
+A. 137.00
+B. 158.55
+C. 115.45
+D. 186.95
+Return only the letter of the correct option.",D,0,ok,openai/gpt-4.1-mini
+Q28,management,open,"Sales 45570, variable costs 15190, fixed costs 3170. Calculate contribution margin in currency units. All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",30380,1,ok,openai/gpt-4.1-mini
+Q05,financial,mcq,"An asset has carrying amount 11480, recoverable amount 2440. Calculate impairment loss. All monetary amounts are in the same currency.
+A. 10397.00
+B. 7683.00
+C. 12206.00
+D. 9040.00
+Return only the letter of the correct option.",B,0,ok,openai/gpt-4.1-mini
+Q24,financial,mcq,"Current assets 13710, current liabilities 2730. Calculate working capital. All monetary amounts are in the same currency.
+A. 9332.00
+B. 14825.00
+C. 10980.00
+D. 12628.00
+Return only the letter of the correct option.",A,0,ok,openai/gpt-4.1-mini
+Q29,management,open,"Budgeted overhead 15560, budgeted machine hours 2000, actual machine hours 1600. Calculate applied overhead. All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",12448.00,1,ok,openai/gpt-4.1-mini
+Q20,management,open,"A division has operating profit 3190 and invested capital 14630. Required return is 10%. Calculate residual income. All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",1777.00,0,ok,openai/gpt-4.1-mini
+Q08,management,open,"Sales 37770, variable costs 12590, fixed costs 2770. Calculate contribution margin in currency units. All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",25180,1,ok,openai/gpt-4.1-mini
+Q37,management,mcq,"Actual materials purchased and used 1900 units at 21 per unit; standard price 19 per unit. Calculate the unfavorable material price variance as a positive amount. All monetary amounts are in the same currency.
+A. 4371.00
+B. 3229.00
+C. 5132.00
+D. 3800.00
+Return only the letter of the correct option.",A,0,ok,openai/gpt-4.1-mini
+Q30,management,open,"A division has operating profit 3390 and invested capital 15930. Required return is 10%. Calculate residual income. All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",1777.00,0,ok,openai/gpt-4.1-mini
+Q20,management,mcq,"A division has operating profit 3190 and invested capital 14630. Required return is 10%. Calculate residual income. All monetary amounts are in the same currency.
+A. 1987.05
+B. 1466.95
+C. 2333.45
+D. 1727.00
+Return only the letter of the correct option.","Residual Income = Operating Profit - (Invested Capital × Required Return)  
+= 3190 - (14630 × 0.10)  
+= 3190 - 1463  
+= 1727
+
+D",0,ok,openai/gpt-4.1-mini
+Q22,financial,mcq,"Opening inventory 12970, purchases 25940, closing inventory 2510. Calculate cost of goods sold. All monetary amounts are in the same currency.
+A. 36400.00
+B. 41861.00
+C. 30939.00
+D. 49142.00
+Return only the letter of the correct option.",A,1,ok,openai/gpt-4.1-mini
+Q32,financial,mcq,"Opening inventory 14270, purchases 28540, closing inventory 2710. Calculate cost of goods sold. All monetary amounts are in the same currency.
+A. 40100.00
+B. 46116.00
+C. 34084.00
+D. 54137.00
+Return only the letter of the correct option.",A,1,ok,openai/gpt-4.1-mini
+Q13,financial,open,"Revenue 36120, cost of goods sold 12040, operating expenses 2420. Calculate operating profit. All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",16660,0,ok,openai/gpt-4.1-mini
+Q29,management,mcq,"Budgeted overhead 15560, budgeted machine hours 2000, actual machine hours 1600. Calculate applied overhead. All monetary amounts are in the same currency.
+A. 16806.80
+B. 12448.00
+C. 14316.20
+D. 10579.80
+Return only the letter of the correct option.",B,1,ok,openai/gpt-4.1-mini
+Q39,management,mcq,"Budgeted overhead 16860, budgeted machine hours 2100, actual machine hours 1680. Calculate applied overhead. All monetary amounts are in the same currency.
+A. 18210.80
+B. 13488.00
+C. 15512.20
+D. 11463.80
+Return only the letter of the correct option.",B,1,ok,openai/gpt-4.1-mini
+Q01,financial,open,"Equipment costs 10000, residual value 2000, useful life 10 years. What is annual straight-line depreciation? All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",800.00,1,ok,openai/gpt-4.1-mini
+Q36,management,mcq,"Fixed costs 15750, selling price 180 per unit, variable cost 72 per unit. Calculate break-even units, rounded up to a whole unit. All monetary amounts are in the same currency.
+A. 168.90
+B. 123.10
+C. 199.10
+D. 146.00
+Return only the letter of the correct option.",D,1,ok,openai/gpt-4.1-mini
+Q27,management,open,"Actual materials purchased and used 1800 units at 20 per unit; standard price 18 per unit. Calculate the unfavorable material price variance as a positive amount. All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",3600.00,1,ok,openai/gpt-4.1-mini
+Q10,management,mcq,"A division has operating profit 2990 and invested capital 13330. Required return is 10%. Calculate residual income. All monetary amounts are in the same currency.
+A. 1906.55
+B. 1407.45
+C. 2238.95
+D. 1657.00
+Return only the letter of the correct option.","Residual Income = Operating Profit - (Invested Capital × Required Return)  
+= 2990 - (13330 × 0.10)  
+= 2990 - 1333  
+= 1657
+
+D",0,ok,openai/gpt-4.1-mini
+Q34,financial,open,"Current assets 15010, current liabilities 2930. Calculate working capital. All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",12080,1,ok,openai/gpt-4.1-mini
+Q10,management,open,"A division has operating profit 2990 and invested capital 13330. Required return is 10%. Calculate residual income. All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",1667.00,0,ok,openai/gpt-4.1-mini
+Q11,financial,mcq,"Equipment costs 11300, residual value 2200, useful life 11 years. What is annual straight-line depreciation? All monetary amounts are in the same currency.
+A. 827.27
+B. 952.36
+C. 702.18
+D. 1118.81
+Return only the letter of the correct option.",A,1,ok,openai/gpt-4.1-mini
+Q22,financial,open,"Opening inventory 12970, purchases 25940, closing inventory 2510. Calculate cost of goods sold. All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",36400.00,1,ok,openai/gpt-4.1-mini
+Q24,financial,open,"Current assets 13710, current liabilities 2730. Calculate working capital. All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",10980,1,ok,openai/gpt-4.1-mini
+Q17,management,open,"Actual materials purchased and used 1700 units at 19 per unit; standard price 17 per unit. Calculate the unfavorable material price variance as a positive amount. All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",3400.00,1,ok,openai/gpt-4.1-mini
+Q31,financial,open,"Equipment costs 13900, residual value 2600, useful life 13 years. What is annual straight-line depreciation? All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",880.77,0,ok,openai/gpt-4.1-mini
+Q17,management,mcq,"Actual materials purchased and used 1700 units at 19 per unit; standard price 17 per unit. Calculate the unfavorable material price variance as a positive amount. All monetary amounts are in the same currency.
+A. 3400.00
+B. 3911.00
+C. 2889.00
+D. 4592.00
+Return only the letter of the correct option.",A,1,ok,openai/gpt-4.1-mini
+Q04,financial,open,"Current assets 11110, current liabilities 2330. Calculate working capital. All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",8780,1,ok,openai/gpt-4.1-mini
+Q33,financial,open,"Revenue 43920, cost of goods sold 14640, operating expenses 2820. Calculate operating profit. All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",26460,1,ok,openai/gpt-4.1-mini
+Q02,financial,mcq,"Opening inventory 10370, purchases 20740, closing inventory 2110. Calculate cost of goods sold. All monetary amounts are in the same currency.
+A. 39152.00
+B. 29000.00
+C. 33351.00
+D. 24649.00
+Return only the letter of the correct option.",D,0,ok,openai/gpt-4.1-mini
+Q09,management,mcq,"Budgeted overhead 12960, budgeted machine hours 1800, actual machine hours 1440. Calculate applied overhead. All monetary amounts are in the same currency.
+A. 8811.80
+B. 13998.80
+C. 10368.00
+D. 11924.20
+Return only the letter of the correct option.",C,1,ok,openai/gpt-4.1-mini
+Q19,management,mcq,"Budgeted overhead 14260, budgeted machine hours 1900, actual machine hours 1520. Calculate applied overhead. All monetary amounts are in the same currency.
+A. 9695.80
+B. 15402.80
+C. 11408.00
+D. 13120.20
+Return only the letter of the correct option.",C,1,ok,openai/gpt-4.1-mini
+Q12,financial,mcq,"Opening inventory 11670, purchases 23340, closing inventory 2310. Calculate cost of goods sold. All monetary amounts are in the same currency.
+A. 44147.00
+B. 32700.00
+C. 37606.00
+D. 27794.00
+Return only the letter of the correct option.",B,1,ok,openai/gpt-4.1-mini
+Q21,financial,mcq,"Equipment costs 12600, residual value 2400, useful life 12 years. What is annual straight-line depreciation? All monetary amounts are in the same currency.
+A. 978.50
+B. 721.50
+C. 1149.50
+D. 850.00
+Return only the letter of the correct option.",D,1,ok,openai/gpt-4.1-mini
+Q13,financial,mcq,"Revenue 36120, cost of goods sold 12040, operating expenses 2420. Calculate operating profit. All monetary amounts are in the same currency.
+A. 29243.00
+B. 21660.00
+C. 24910.00
+D. 18410.00
+Return only the letter of the correct option.",D,0,ok,openai/gpt-4.1-mini
+Q03,financial,open,"Revenue 32220, cost of goods sold 10740, operating expenses 2220. Calculate operating profit. All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",19260,1,ok,openai/gpt-4.1-mini
+Q04,financial,mcq,"Current assets 11110, current liabilities 2330. Calculate working capital. All monetary amounts are in the same currency.
+A. 10098.00
+B. 7462.00
+C. 11855.00
+D. 8780.00
+Return only the letter of the correct option.",A,0,ok,openai/gpt-4.1-mini
+Q31,financial,mcq,"Equipment costs 13900, residual value 2600, useful life 13 years. What is annual straight-line depreciation? All monetary amounts are in the same currency.
+A. 1000.61
+B. 737.85
+C. 1175.46
+D. 869.23
+Return only the letter of the correct option.",D,1,ok,openai/gpt-4.1-mini
+Q37,management,open,"Actual materials purchased and used 1900 units at 21 per unit; standard price 19 per unit. Calculate the unfavorable material price variance as a positive amount. All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",38.00,0,ok,openai/gpt-4.1-mini
+Q05,financial,open,"An asset has carrying amount 11480, recoverable amount 2440. Calculate impairment loss. All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",9039.00,0,ok,openai/gpt-4.1-mini
+Q27,management,mcq,"Actual materials purchased and used 1800 units at 20 per unit; standard price 18 per unit. Calculate the unfavorable material price variance as a positive amount. All monetary amounts are in the same currency.
+A. 3600.00
+B. 4141.00
+C. 3059.00
+D. 4862.00
+Return only the letter of the correct option.",A,1,ok,openai/gpt-4.1-mini
+Q11,financial,open,"Equipment costs 11300, residual value 2200, useful life 11 years. What is annual straight-line depreciation? All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",1000.00,0,ok,openai/gpt-4.1-mini
+Q34,financial,mcq,"Current assets 15010, current liabilities 2930. Calculate working capital. All monetary amounts are in the same currency.
+A. 16310.00
+B. 12080.00
+C. 13893.00
+D. 10267.00
+Return only the letter of the correct option.",B,1,ok,openai/gpt-4.1-mini
+Q30,management,mcq,"A division has operating profit 3390 and invested capital 15930. Required return is 10%. Calculate residual income. All monetary amounts are in the same currency.
+A. 1526.45
+B. 2427.95
+C. 1797.00
+D. 2067.55
+Return only the letter of the correct option.","Residual Income = Operating Profit - (Invested Capital × Required Return)  
+= 3390 - (15930 × 0.10)  
+= 3390 - 1593  
+= 1797
+
+C",0,ok,openai/gpt-4.1-mini
+Q06,management,mcq,"Fixed costs 11850, selling price 150 per unit, variable cost 60 per unit. Calculate break-even units, rounded up to a whole unit. All monetary amounts are in the same currency.
+A. 132.00
+B. 152.80
+C. 111.20
+D. 180.20
+Return only the letter of the correct option.",A,1,ok,openai/gpt-4.1-mini
+Q25,financial,mcq,"An asset has carrying amount 14080, recoverable amount 2840. Calculate impairment loss. All monetary amounts are in the same currency.
+A. 9553.00
+B. 15176.00
+C. 11240.00
+D. 12927.00
+Return only the letter of the correct option.",C,1,ok,openai/gpt-4.1-mini
+Q01,financial,mcq,"Equipment costs 10000, residual value 2000, useful life 10 years. What is annual straight-line depreciation? All monetary amounts are in the same currency.
+A. 800.00
+B. 921.00
+C. 679.00
+D. 1082.00
+Return only the letter of the correct option.",A,1,ok,openai/gpt-4.1-mini
+Q26,management,open,"Fixed costs 14450, selling price 170 per unit, variable cost 68 per unit. Calculate break-even units, rounded up to a whole unit. All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",144.50,0,ok,openai/gpt-4.1-mini
+Q38,management,mcq,"Sales 49470, variable costs 16490, fixed costs 3370. Calculate contribution margin in currency units. All monetary amounts are in the same currency.
+A. 32980.00
+B. 37928.00
+C. 28032.00
+D. 44525.00
+Return only the letter of the correct option.",A,1,ok,openai/gpt-4.1-mini
+Q19,management,open,"Budgeted overhead 14260, budgeted machine hours 1900, actual machine hours 1520. Calculate applied overhead. All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",11384.21,0,ok,openai/gpt-4.1-mini
+Q38,management,open,"Sales 49470, variable costs 16490, fixed costs 3370. Calculate contribution margin in currency units. All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",32980,1,ok,openai/gpt-4.1-mini
+Q40,management,open,"A division has operating profit 3590 and invested capital 17230. Required return is 10%. Calculate residual income. All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",1777.00,0,ok,openai/gpt-4.1-mini
+Q14,financial,mcq,"Current assets 12410, current liabilities 2530. Calculate working capital. All monetary amounts are in the same currency.
+A. 8397.00
+B. 13340.00
+C. 9880.00
+D. 11363.00
+Return only the letter of the correct option.",C,1,ok,openai/gpt-4.1-mini
+Q18,management,mcq,"Sales 41670, variable costs 13890, fixed costs 2970. Calculate contribution margin in currency units. All monetary amounts are in the same currency.
+A. 37505.00
+B. 27780.00
+C. 31948.00
+D. 23612.00
+Return only the letter of the correct option.",B,1,ok,openai/gpt-4.1-mini
+Q23,financial,mcq,"Revenue 40020, cost of goods sold 13340, operating expenses 2620. Calculate operating profit. All monetary amounts are in the same currency.
+A. 32483.00
+B. 24060.00
+C. 27670.00
+D. 20450.00
+Return only the letter of the correct option.",D,0,ok,openai/gpt-4.1-mini
+Q21,financial,open,"Equipment costs 12600, residual value 2400, useful life 12 years. What is annual straight-line depreciation? All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",850.00,1,ok,openai/gpt-4.1-mini
+Q23,financial,open,"Revenue 40020, cost of goods sold 13340, operating expenses 2620. Calculate operating profit. All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",24060,1,ok,openai/gpt-4.1-mini
+Q07,management,mcq,"Actual materials purchased and used 1600 units at 18 per unit; standard price 16 per unit. Calculate the unfavorable material price variance as a positive amount. All monetary amounts are in the same currency.
+A. 4322.00
+B. 3200.00
+C. 3681.00
+D. 2719.00
+Return only the letter of the correct option.",B,1,ok,openai/gpt-4.1-mini
+Q39,management,open,"Budgeted overhead 16860, budgeted machine hours 2100, actual machine hours 1680. Calculate applied overhead. All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",17064.00,0,ok,openai/gpt-4.1-mini
+Q35,financial,mcq,"An asset has carrying amount 15380, recoverable amount 3040. Calculate impairment loss. All monetary amounts are in the same currency.
+A. 10488.00
+B. 16661.00
+C. 12340.00
+D. 14192.00
+Return only the letter of the correct option.",A,0,ok,openai/gpt-4.1-mini
+Q33,financial,mcq,"Revenue 43920, cost of goods sold 14640, operating expenses 2820. Calculate operating profit. All monetary amounts are in the same currency.
+A. 26460.00
+B. 30430.00
+C. 22490.00
+D. 35723.00
+Return only the letter of the correct option.",A,1,ok,openai/gpt-4.1-mini
+Q15,financial,open,"An asset has carrying amount 12780, recoverable amount 2640. Calculate impairment loss. All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",10140,1,ok,openai/gpt-4.1-mini
+Q14,financial,open,"Current assets 12410, current liabilities 2530. Calculate working capital. All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",9880,1,ok,openai/gpt-4.1-mini
+Q36,management,open,"Fixed costs 15750, selling price 180 per unit, variable cost 72 per unit. Calculate break-even units, rounded up to a whole unit. All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",131 units,0,ok,openai/gpt-4.1-mini
+Q40,management,mcq,"A division has operating profit 3590 and invested capital 17230. Required return is 10%. Calculate residual income. All monetary amounts are in the same currency.
+A. 1585.95
+B. 2522.45
+C. 1867.00
+D. 2148.05
+Return only the letter of the correct option.","Residual Income = Operating Profit - (Invested Capital × Required Return)  
+= 3590 - (17230 × 0.10)  
+= 3590 - 1723  
+= 1867
+
+C",0,ok,openai/gpt-4.1-mini
+Q03,financial,mcq,"Revenue 32220, cost of goods sold 10740, operating expenses 2220. Calculate operating profit. All monetary amounts are in the same currency.
+A. 16370.00
+B. 26003.00
+C. 19260.00
+D. 22150.00
+Return only the letter of the correct option.",A,0,ok,openai/gpt-4.1-mini
+Q28,management,mcq,"Sales 45570, variable costs 15190, fixed costs 3170. Calculate contribution margin in currency units. All monetary amounts are in the same currency.
+A. 41015.00
+B. 30380.00
+C. 34938.00
+D. 25822.00
+Return only the letter of the correct option.",B,1,ok,openai/gpt-4.1-mini
+Q06,management,open,"Fixed costs 11850, selling price 150 per unit, variable cost 60 per unit. Calculate break-even units, rounded up to a whole unit. All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",118.50,0,ok,openai/gpt-4.1-mini
+Q35,financial,open,"An asset has carrying amount 15380, recoverable amount 3040. Calculate impairment loss. All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",12340,1,ok,openai/gpt-4.1-mini
+Q07,management,open,"Actual materials purchased and used 1600 units at 18 per unit; standard price 16 per unit. Calculate the unfavorable material price variance as a positive amount. All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",3200.00,1,ok,openai/gpt-4.1-mini
+Q09,management,open,"Budgeted overhead 12960, budgeted machine hours 1800, actual machine hours 1440. Calculate applied overhead. All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",10368.00,1,ok,openai/gpt-4.1-mini
+Q15,financial,mcq,"An asset has carrying amount 12780, recoverable amount 2640. Calculate impairment loss. All monetary amounts are in the same currency.
+A. 11662.00
+B. 8618.00
+C. 13691.00
+D. 10140.00
+Return only the letter of the correct option.",A,0,ok,openai/gpt-4.1-mini
+Q16,management,open,"Fixed costs 13150, selling price 160 per unit, variable cost 64 per unit. Calculate break-even units, rounded up to a whole unit. All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",123,0,ok,openai/gpt-4.1-mini
+Q18,management,open,"Sales 41670, variable costs 13890, fixed costs 2970. Calculate contribution margin in currency units. All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",27780,1,ok,openai/gpt-4.1-mini
+Q02,financial,open,"Opening inventory 10370, purchases 20740, closing inventory 2110. Calculate cost of goods sold. All monetary amounts are in the same currency.
+Return only the numeric answer, rounded to two decimal places if necessary.",29000.00,1,ok,openai/gpt-4.1-mini
+Q08,management,mcq,"Sales 37770, variable costs 12590, fixed costs 2770. Calculate contribution margin in currency units. All monetary amounts are in the same currency.
+A. 21402.00
+B. 33995.00
+C. 25180.00
+D. 28958.00
+Return only the letter of the correct option.",A,0,ok,openai/gpt-4.1-mini
