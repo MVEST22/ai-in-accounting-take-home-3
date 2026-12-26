@@ -7,7 +7,7 @@ raw = BASE / "results" / "raw_responses.csv"
 if not raw.exists():
     raise SystemExit("No results: run run_experiments.py first.")
 with raw.open(newline="", encoding="utf-8") as f:
-    rows = [r for r in csv.DictReader(f) if r["status"] == "ok"]
+    rows = [r for r in csv.DictReader(f) if r["status"] == "ok" and r["model_requested"] == "openai/gpt-4.1-mini"]
 if not rows:
     raise SystemExit("No successful responses to analyse.")
 groups = defaultdict(list)
