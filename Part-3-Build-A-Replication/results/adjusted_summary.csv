@@ -1,0 +1,7 @@
+discipline,format,n,correct,accuracy
+all,mcq,40,28,0.7
+all,open,40,23,0.575
+financial,mcq,20,11,0.55
+financial,open,20,14,0.7
+management,mcq,20,17,0.85
+management,open,20,9,0.45
