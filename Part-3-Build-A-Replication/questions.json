@@ -1,0 +1,482 @@
+[
+  {
+    "id": "Q01",
+    "discipline": "financial",
+    "question": "Equipment costs 10000, residual value 2000, useful life 10 years. What is annual straight-line depreciation?",
+    "answer": 800,
+    "options": [
+      800,
+      921,
+      679,
+      1082
+    ]
+  },
+  {
+    "id": "Q02",
+    "discipline": "financial",
+    "question": "Opening inventory 10370, purchases 20740, closing inventory 2110. Calculate cost of goods sold.",
+    "answer": 29000,
+    "options": [
+      39152,
+      29000,
+      33351,
+      24649
+    ]
+  },
+  {
+    "id": "Q03",
+    "discipline": "financial",
+    "question": "Revenue 32220, cost of goods sold 10740, operating expenses 2220. Calculate operating profit.",
+    "answer": 19260,
+    "options": [
+      16370,
+      26003,
+      19260,
+      22150
+    ]
+  },
+  {
+    "id": "Q04",
+    "discipline": "financial",
+    "question": "Current assets 11110, current liabilities 2330. Calculate working capital.",
+    "answer": 8780,
+    "options": [
+      10098,
+      7462,
+      11855,
+      8780
+    ]
+  },
+  {
+    "id": "Q05",
+    "discipline": "financial",
+    "question": "An asset has carrying amount 11480, recoverable amount 2440. Calculate impairment loss.",
+    "answer": 9040,
+    "options": [
+      10397,
+      7683,
+      12206,
+      9040
+    ]
+  },
+  {
+    "id": "Q06",
+    "discipline": "management",
+    "question": "Fixed costs 11850, selling price 150 per unit, variable cost 60 per unit. Calculate break-even units, rounded up to a whole unit.",
+    "answer": 132,
+    "options": [
+      132,
+      152.8,
+      111.2,
+      180.2
+    ]
+  },
+  {
+    "id": "Q07",
+    "discipline": "management",
+    "question": "Actual materials purchased and used 1600 units at 18 per unit; standard price 16 per unit. Calculate the unfavorable material price variance as a positive amount.",
+    "answer": 3200,
+    "options": [
+      4322,
+      3200,
+      3681,
+      2719
+    ]
+  },
+  {
+    "id": "Q08",
+    "discipline": "management",
+    "question": "Sales 37770, variable costs 12590, fixed costs 2770. Calculate contribution margin in currency units.",
+    "answer": 25180,
+    "options": [
+      21402,
+      33995,
+      25180,
+      28958
+    ]
+  },
+  {
+    "id": "Q09",
+    "discipline": "management",
+    "question": "Budgeted overhead 12960, budgeted machine hours 1800, actual machine hours 1440. Calculate applied overhead.",
+    "answer": 10368,
+    "options": [
+      8811.8,
+      13998.8,
+      10368,
+      11924.2
+    ]
+  },
+  {
+    "id": "Q10",
+    "discipline": "management",
+    "question": "A division has operating profit 2990 and invested capital 13330. Required return is 10%. Calculate residual income.",
+    "answer": 1657,
+    "options": [
+      1906.55,
+      1407.45,
+      2238.95,
+      1657
+    ]
+  },
+  {
+    "id": "Q11",
+    "discipline": "financial",
+    "question": "Equipment costs 11300, residual value 2200, useful life 11 years. What is annual straight-line depreciation?",
+    "answer": 827.27,
+    "options": [
+      827.27,
+      952.36,
+      702.18,
+      1118.81
+    ]
+  },
+  {
+    "id": "Q12",
+    "discipline": "financial",
+    "question": "Opening inventory 11670, purchases 23340, closing inventory 2310. Calculate cost of goods sold.",
+    "answer": 32700,
+    "options": [
+      44147,
+      32700,
+      37606,
+      27794
+    ]
+  },
+  {
+    "id": "Q13",
+    "discipline": "financial",
+    "question": "Revenue 36120, cost of goods sold 12040, operating expenses 2420. Calculate operating profit.",
+    "answer": 21660,
+    "options": [
+      29243,
+      21660,
+      24910,
+      18410
+    ]
+  },
+  {
+    "id": "Q14",
+    "discipline": "financial",
+    "question": "Current assets 12410, current liabilities 2530. Calculate working capital.",
+    "answer": 9880,
+    "options": [
+      8397,
+      13340,
+      9880,
+      11363
+    ]
+  },
+  {
+    "id": "Q15",
+    "discipline": "financial",
+    "question": "An asset has carrying amount 12780, recoverable amount 2640. Calculate impairment loss.",
+    "answer": 10140,
+    "options": [
+      11662,
+      8618,
+      13691,
+      10140
+    ]
+  },
+  {
+    "id": "Q16",
+    "discipline": "management",
+    "question": "Fixed costs 13150, selling price 160 per unit, variable cost 64 per unit. Calculate break-even units, rounded up to a whole unit.",
+    "answer": 137,
+    "options": [
+      137,
+      158.55,
+      115.45,
+      186.95
+    ]
+  },
+  {
+    "id": "Q17",
+    "discipline": "management",
+    "question": "Actual materials purchased and used 1700 units at 19 per unit; standard price 17 per unit. Calculate the unfavorable material price variance as a positive amount.",
+    "answer": 3400,
+    "options": [
+      3400,
+      3911,
+      2889,
+      4592
+    ]
+  },
+  {
+    "id": "Q18",
+    "discipline": "management",
+    "question": "Sales 41670, variable costs 13890, fixed costs 2970. Calculate contribution margin in currency units.",
+    "answer": 27780,
+    "options": [
+      37505,
+      27780,
+      31948,
+      23612
+    ]
+  },
+  {
+    "id": "Q19",
+    "discipline": "management",
+    "question": "Budgeted overhead 14260, budgeted machine hours 1900, actual machine hours 1520. Calculate applied overhead.",
+    "answer": 11408,
+    "options": [
+      9695.8,
+      15402.8,
+      11408,
+      13120.2
+    ]
+  },
+  {
+    "id": "Q20",
+    "discipline": "management",
+    "question": "A division has operating profit 3190 and invested capital 14630. Required return is 10%. Calculate residual income.",
+    "answer": 1727,
+    "options": [
+      1987.05,
+      1466.95,
+      2333.45,
+      1727
+    ]
+  },
+  {
+    "id": "Q21",
+    "discipline": "financial",
+    "question": "Equipment costs 12600, residual value 2400, useful life 12 years. What is annual straight-line depreciation?",
+    "answer": 850,
+    "options": [
+      978.5,
+      721.5,
+      1149.5,
+      850
+    ]
+  },
+  {
+    "id": "Q22",
+    "discipline": "financial",
+    "question": "Opening inventory 12970, purchases 25940, closing inventory 2510. Calculate cost of goods sold.",
+    "answer": 36400,
+    "options": [
+      36400,
+      41861,
+      30939,
+      49142
+    ]
+  },
+  {
+    "id": "Q23",
+    "discipline": "financial",
+    "question": "Revenue 40020, cost of goods sold 13340, operating expenses 2620. Calculate operating profit.",
+    "answer": 24060,
+    "options": [
+      32483,
+      24060,
+      27670,
+      20450
+    ]
+  },
+  {
+    "id": "Q24",
+    "discipline": "financial",
+    "question": "Current assets 13710, current liabilities 2730. Calculate working capital.",
+    "answer": 10980,
+    "options": [
+      9332,
+      14825,
+      10980,
+      12628
+    ]
+  },
+  {
+    "id": "Q25",
+    "discipline": "financial",
+    "question": "An asset has carrying amount 14080, recoverable amount 2840. Calculate impairment loss.",
+    "answer": 11240,
+    "options": [
+      9553,
+      15176,
+      11240,
+      12927
+    ]
+  },
+  {
+    "id": "Q26",
+    "discipline": "management",
+    "question": "Fixed costs 14450, selling price 170 per unit, variable cost 68 per unit. Calculate break-even units, rounded up to a whole unit.",
+    "answer": 142,
+    "options": [
+      164.3,
+      119.7,
+      193.7,
+      142
+    ]
+  },
+  {
+    "id": "Q27",
+    "discipline": "management",
+    "question": "Actual materials purchased and used 1800 units at 20 per unit; standard price 18 per unit. Calculate the unfavorable material price variance as a positive amount.",
+    "answer": 3600,
+    "options": [
+      3600,
+      4141,
+      3059,
+      4862
+    ]
+  },
+  {
+    "id": "Q28",
+    "discipline": "management",
+    "question": "Sales 45570, variable costs 15190, fixed costs 3170. Calculate contribution margin in currency units.",
+    "answer": 30380,
+    "options": [
+      41015,
+      30380,
+      34938,
+      25822
+    ]
+  },
+  {
+    "id": "Q29",
+    "discipline": "management",
+    "question": "Budgeted overhead 15560, budgeted machine hours 2000, actual machine hours 1600. Calculate applied overhead.",
+    "answer": 12448,
+    "options": [
+      16806.8,
+      12448,
+      14316.2,
+      10579.8
+    ]
+  },
+  {
+    "id": "Q30",
+    "discipline": "management",
+    "question": "A division has operating profit 3390 and invested capital 15930. Required return is 10%. Calculate residual income.",
+    "answer": 1797,
+    "options": [
+      1526.45,
+      2427.95,
+      1797,
+      2067.55
+    ]
+  },
+  {
+    "id": "Q31",
+    "discipline": "financial",
+    "question": "Equipment costs 13900, residual value 2600, useful life 13 years. What is annual straight-line depreciation?",
+    "answer": 869.23,
+    "options": [
+      1000.61,
+      737.85,
+      1175.46,
+      869.23
+    ]
+  },
+  {
+    "id": "Q32",
+    "discipline": "financial",
+    "question": "Opening inventory 14270, purchases 28540, closing inventory 2710. Calculate cost of goods sold.",
+    "answer": 40100,
+    "options": [
+      40100,
+      46116,
+      34084,
+      54137
+    ]
+  },
+  {
+    "id": "Q33",
+    "discipline": "financial",
+    "question": "Revenue 43920, cost of goods sold 14640, operating expenses 2820. Calculate operating profit.",
+    "answer": 26460,
+    "options": [
+      26460,
+      30430,
+      22490,
+      35723
+    ]
+  },
+  {
+    "id": "Q34",
+    "discipline": "financial",
+    "question": "Current assets 15010, current liabilities 2930. Calculate working capital.",
+    "answer": 12080,
+    "options": [
+      16310,
+      12080,
+      13893,
+      10267
+    ]
+  },
+  {
+    "id": "Q35",
+    "discipline": "financial",
+    "question": "An asset has carrying amount 15380, recoverable amount 3040. Calculate impairment loss.",
+    "answer": 12340,
+    "options": [
+      10488,
+      16661,
+      12340,
+      14192
+    ]
+  },
+  {
+    "id": "Q36",
+    "discipline": "management",
+    "question": "Fixed costs 15750, selling price 180 per unit, variable cost 72 per unit. Calculate break-even units, rounded up to a whole unit.",
+    "answer": 146,
+    "options": [
+      168.9,
+      123.1,
+      199.1,
+      146
+    ]
+  },
+  {
+    "id": "Q37",
+    "discipline": "management",
+    "question": "Actual materials purchased and used 1900 units at 21 per unit; standard price 19 per unit. Calculate the unfavorable material price variance as a positive amount.",
+    "answer": 3800,
+    "options": [
+      4371,
+      3229,
+      5132,
+      3800
+    ]
+  },
+  {
+    "id": "Q38",
+    "discipline": "management",
+    "question": "Sales 49470, variable costs 16490, fixed costs 3370. Calculate contribution margin in currency units.",
+    "answer": 32980,
+    "options": [
+      32980,
+      37928,
+      28032,
+      44525
+    ]
+  },
+  {
+    "id": "Q39",
+    "discipline": "management",
+    "question": "Budgeted overhead 16860, budgeted machine hours 2100, actual machine hours 1680. Calculate applied overhead.",
+    "answer": 13488,
+    "options": [
+      18210.8,
+      13488,
+      15512.2,
+      11463.8
+    ]
+  },
+  {
+    "id": "Q40",
+    "discipline": "management",
+    "question": "A division has operating profit 3590 and invested capital 17230. Required return is 10%. Calculate residual income.",
+    "answer": 1867,
+    "options": [
+      1585.95,
+      2522.45,
+      1867,
+      2148.05
+    ]
+  }
+]
