@@ -1,9 +1,2 @@
-# Local project version
-
-Build a project-based simulator using local `AGENTS.md` and `SKILL.md` files and the required course knowledge base.
-
-The interview should take approximately five minutes, progress from basic to difficult questions one at a time, and end with feedback on strengths, knowledge gaps and review recommendations.
-
-Add the project configuration, knowledge-base files (where sharing is permitted) and a complete interview transcript when available.
-
-[Assignment requirements and knowledge-base links](../ASSIGNMENT.md)
+# Local interview simulator
+Run in Python 3 with OPENROUTER_API_KEY set in your environment: `python interview.py`. Type `start interview`. Four questions are asked in a local terminal chat, with remote inference. Allow about one minute per answer. The transcript is saved automatically. Requires internet and API credit. The source transcripts are local reference material; do not publish them without checking redistribution permissions. Anthropic.md contains notes based on the public course overview (not full lessons): https://www.coursera.org/learn/ai-capabilities-and-limitations. IBM source links are in the assignment brief; Karpathy: https://www.youtube.com/watch?v=7xTGNNLPyMI. All 24 IBM transcript sections were identified by chapter-one headings. Retrieval is simple keyword matching, not guaranteed to select every relevant passage. No live API test has been performed.
