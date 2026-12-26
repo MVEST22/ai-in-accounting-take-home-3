@@ -1,0 +1,4 @@
+Complete pairs: 40/40
+MCQ only correct: 8
+Open only correct: 8
+Exact McNemar p-value: 1.000000
