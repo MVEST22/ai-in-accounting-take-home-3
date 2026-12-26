@@ -1,0 +1,5 @@
+# Paired conceptual replication
+Wood et al. (2023), https://doi.org/10.2308/ISSUES-2023-013.
+40 synthetic questions: 10 calculation templates, four variants each; 20 financial and 20 management accounting. Each is presented as multiple choice and open numeric response, in independent requests with seeded randomized order. GPT-4.1 Mini, temperature zero, no tools. Correctness is exact option or numeric answer within 0.005. Invalid answer formats count as incorrect; API failures excluded and retried by rerunning. Report accuracy and exact paired McNemar test (exploratory because template variants are related). Distractors are numerical perturbations, not validated student misconceptions. Simple questions may produce ceiling effects. No direct comparison to original student scores is warranted.
+
+Windows CMD: set OPENROUTER_API_KEY to your existing key, then run `python run_experiment.py` and `python analyse_results.py`. Never commit the key. No third-party Python packages required. Results pending execution.
