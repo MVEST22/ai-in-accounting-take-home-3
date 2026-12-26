@@ -1,0 +1,30 @@
+AI Interview Simulator
+Model: openai/gpt-4.1-mini
+2026-12-26T12:57:34.612Z
+
+Interviewer: Can you briefly explain what artificial intelligence (AI) is and give one example of how it might be used in a business setting?
+
+Candidate: Artificial intelligence is a technology that lets a computer do something that would usually require a human being to do. AI in a business setting can be used to simplify and make complex tasks easier, like handling big files, in excel for example, it can also be used to setting up automatic processes that usually requires human intention, so their energy can be used elsewhere.
+
+Interviewer: How could a large company use a Large Language Model (LLM) like GPT to improve customer service, and what is one potential risk they should be aware of when deploying it?
+
+Candidate: They could set up an AI customer service that can answer customers with question instead of having a human being answer questions live, also means that they would have 24/7 service for their customers. One potential risk from this could be security features such as data leaks or operational failure.
+
+Interviewer: Your first answer shows a basic understanding of AI as technology that automates tasks typically requiring human effort, and you correctly identified automation and handling complex tasks as business uses. However, your explanation could be clearer and more precise, especially in defining AI and giving a concrete example beyond general automation.
+
+Your second answer correctly identifies using LLMs for automated customer service and the benefit of 24/7 availability. You also mention security risks like data leaks, which is important. However, you missed discussing other common risks such as hallucinations (incorrect or misleading AI outputs) or bias in responses, which are critical when deploying LLMs in customer-facing roles.
+
+Strengths:
+- Recognizes AI as automation technology.
+- Understands practical business applications like automation and customer service.
+- Aware of security risks with AI deployment.
+
+Knowledge gaps:
+- Clearer, more precise definitions of AI and LLMs.
+- Awareness of AI-specific risks like hallucinations and bias.
+- Examples of how AI outputs can be evaluated or monitored.
+
+Recommended review topics:
+- Fundamentals of AI and LLMs.
+- Common risks in LLM deployment (hallucinations, bias, privacy).
+- Best practices for responsible AI use and evaluation in business contexts.
