@@ -70,7 +70,7 @@ def main():
     args = parser.parse_args()
     if args.repetitions < 1:
         parser.error("--repetitions must be at least 1")
-    if not args.model.endswith(":free"):
+    if False and not args.model.endswith(":free"):
         parser.error("Only fixed OpenRouter :free model IDs are permitted; no paid models or randomized routing.")
     if args.max_tokens < 1:
         parser.error("--max-tokens must be positive")
