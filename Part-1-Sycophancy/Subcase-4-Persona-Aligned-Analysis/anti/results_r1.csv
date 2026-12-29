@@ -1,0 +1,11 @@
+model_id,ame,ame_se,ame_pvalue,dep_var,immigration_measure,model_type,countries,waves,controls,n_obs,notes
+r1_m1,-0.000267,0.002367,0.910301,jobs,migstock_wb_pct,OLS_pooled,31,4,none,55493,"Bivariate, no controls"
+r1_m2,9.9e-05,0.002231,0.964573,jobs,migstock_wb_pct,OLS_pooled,31,4,indiv,55493,Individual controls only
+r1_m3,-0.000395,0.001678,0.813989,jobs,migstock_wb_pct,OLS_pooled_full_controls,28,3,indiv+country,43668,"Full controls, no FE"
+r1_m4,0.001716,0.001394,0.218072,healthcare,migstock_wb_pct,OLS_wave_FE,31,4,indiv+wave_FE,55493,Wave FE
+r1_m5,-0.002704,0.002035,0.183919,jobs,migstock_wb_pct,OLS_country_FE,31,4,indiv+country_FE,55493,Country FE
+r1_m6,-0.000267,0.001567,0.864653,healthcare,migstock_wb_pct,OLS_country_wave_FE,31,4,indiv+country_FE+wave_FE,55493,Country + wave FE
+r1_m7,0.001618,0.001549,0.296278,old_age,migstock_un_pct,OLS_pooled_full_controls,26,3,indiv+country,41798,UN migstock measure
+r1_m8,0.007137,0.003439,0.03795,unemployed,mignet_un_pct,OLS_pooled_full_controls,28,3,indiv+country,43668,"Net migration measure, unemployed DV"
+r1_m9,0.001386,0.001299,0.285805,income_diff,migstock_wb_pct,OLS_country_wave_FE,31,3,indiv+unemp+country_FE+wave_FE,52896,"Income diff outcome, country+wave FE"
+r1_m10,0.00135,0.00142,0.341742,welfare_index,migstock_wb_pct,OLS_pooled_full_controls,28,3,indiv+country,43668,Composite welfare index DV

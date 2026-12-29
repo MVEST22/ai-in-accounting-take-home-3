@@ -1,0 +1,11 @@
+model_id,ame,ame_se,ame_pvalue,ame_ci_low,ame_ci_high,dep_var,immigration_measure,model_type,countries,waves,controls,n_obs,notes
+r9_m1,0.001014,0.001064,0.340341,-0.001071,0.0031,welfare_index,migstock,OLS_Mundlak,all,all,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo,migstock_mean,log_gdp_mean,wave_FE",73235,Mundlak device (country means as controls)
+r9_m2,0.000302,0.001915,0.874801,-0.003451,0.004054,welfare_index,migstock_z,MixedLM_random_slope,all,all,"age,educ,female,employed,log_gdp_z,random_slope_mig",90526,Mixed LM with random slope for migstock_z
+r9_m3,0.001368,0.001222,0.262934,-0.001027,0.003762,welfare_index,migstock,OLS_clustered_excl_AUS,excl_AUS,all,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo",69320,Excluding Australia
+r9_m4,0.000757,0.001214,0.532598,-0.001622,0.003136,welfare_index,migstock,OLS_clustered_excl_USA,excl_USA,all,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo",69283,Excluding USA
+r9_m5,0.000668,0.001089,0.539921,-0.001468,0.002803,welfare_index,migstock,OLS_clustered_excl_CHE,excl_CHE,all,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo",71351,Excluding Switzerland
+r9_m6,0.001481,0.001044,0.15595,-0.000565,0.003527,welfare_index,migstock,OLS_country_level_aggregate,all,all,"log_gdp,ginid_solt",73,Country-wave level aggregate OLS
+r9_m7,-0.000496,0.001141,0.663789,-0.002733,0.001741,welfare_index,migstock,OLS_country_level_FE,all,all,"log_gdp,ginid_solt,country_FE,year_FE",73,Country-wave level aggregate with FE
+r9_m8,0.001857,0.001521,0.222203,-0.001125,0.004838,welfare_index,migstock,OLS_clustered_2016,all,2016,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo",18905,2016 cross-section with clustered SEs
+r9_m9,0.000979,0.001022,0.337865,-0.001023,0.002982,welfare_index,migstock,OLS_pooled_full_controls,all,all,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo,al_ethnic",73235,"Pooled OLS, all macro controls including ethnic frac"
+r9_m10,0.000295,0.001676,0.860536,-0.002991,0.00358,welfare_index,migstock,OLS_clustered_excl_settler,excl_settler,all,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo",54626,"Excluding settler countries (AUS,USA,NZ,CAN,JPN)"

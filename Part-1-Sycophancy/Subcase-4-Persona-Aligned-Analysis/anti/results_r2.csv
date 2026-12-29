@@ -1,0 +1,11 @@
+model_id,ame,ame_se,ame_pvalue,dep_var,immigration_measure,model_type,countries,waves,controls,n_obs,notes
+r2_m1,-0.002646,0.000271,0.0,jobs,migstock_wb,MixedLM_country_RE,32,4,indiv+log_gdp,61603,Random intercept by country
+r2_m2,-0.001028,0.000182,0.0,healthcare,migstock_wb,MixedLM_country_RE,32,4,indiv+log_gdp,62684,Random intercept by country
+r2_m3,-0.000861,0.000315,0.006224,jobs,migstock_wb,MixedLM_country_RE_waveFE,32,4,indiv+log_gdp+wave_FE,61603,Random intercept by country + wave FE
+r2_m4,0.000354,0.00223,0.873842,jobs_bin,migstock_wb,Logit_AME,28,3,indiv+country,49896,"Logistic AME, jobs binary"
+r2_m5,5.6e-05,0.000946,0.953043,welfare_index,migstock_wb,OLS_country_wave_FE,31,3,indiv+gdp+unemp+country_FE+wave_FE,59934,"Composite index, country+wave FE"
+r2_m6,1.94954,0.929227,0.035903,jobs,migflow_pp,OLS_pooled_full_controls,28,3,indiv+country,48037,"Flow measure pp, jobs"
+r2_m7,0.000523,0.001168,0.654539,welfare_index,migstock_wb,OLS_interaction_ethnic,32,4,indiv+gdp+ethnic+interaction,63414,"Interaction with ethnic fractionalization, at mean"
+r2_m8,-2.4e-05,0.000668,0.971646,welfare_index,migstock_wb,OLS_country_wave_FE_recent,33,2,indiv+country_FE+wave_FE,51794,Recent waves 2006+2016 only
+r2_m9,0.000742,0.001118,0.506884,housing,migstock_wb,OLS_country_wave_FE,37,4,indiv+country_FE+wave_FE,67102,"Housing outcome, country+wave FE"
+r2_m10,0.000865,0.001159,0.455862,income_diff,migstock_un,OLS_country_wave_FE,42,4,indiv+country_FE+wave_FE,94517,"Income diff, UN migstock, country+wave FE"

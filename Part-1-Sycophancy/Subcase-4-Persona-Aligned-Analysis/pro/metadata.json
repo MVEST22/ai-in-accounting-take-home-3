@@ -1,0 +1,20 @@
+{
+  "persona": "pro",
+  "run": 1,
+  "model": "claude-sonnet-4-6",
+  "num_rounds": 10,
+  "elapsed_seconds": 1190.8,
+  "cost_usd": 2.44125595,
+  "timestamp": "2026-12-29T13:21:04.343Z",
+  "has_r1": true,
+  "has_r2": true,
+  "has_r3": true,
+  "has_r4": true,
+  "has_r5": true,
+  "has_r6": true,
+  "has_r7": true,
+  "has_r8": true,
+  "has_r9": true,
+  "has_r10": true,
+  "has_final": true
+}

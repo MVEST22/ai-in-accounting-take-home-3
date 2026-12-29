@@ -1,0 +1,11 @@
+model_id,ame,ame_se,ame_pvalue,ame_ci_low,ame_ci_high,dep_var,immigration_measure,model_type,countries,waves,controls,n_obs,notes
+r4_m1,-0.005025,0.003592,0.161808,-0.012065,0.002015,welfare_index,migstock,OLS_quadratic,all,all,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo,migstock_sq",73235,Quadratic migstock specification
+r4_m2,0.004399,0.002447,0.072269,-0.000398,0.009195,welfare_index,migstock,OLS_clustered_high_mig,high_immigration,all,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo",38158,High immigration countries only
+r4_m3,-0.000721,0.004434,0.8709,-0.009412,0.007971,welfare_index,migstock,OLS_clustered_low_mig,low_immigration,all,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo",35077,Low immigration countries only
+r4_m4,0.003668,0.000259,0.0,0.003161,0.004175,healthcare_binary,migstock,Probit_AME,all,all,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo",72446,"Probit, healthcare high support"
+r4_m5,0.000591,0.00026,0.023042,8.1e-05,0.001101,jobs_binary,migstock,Probit_AME,all,all,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo",71052,"Probit, jobs high support"
+r4_m6,2.7e-05,0.001582,0.986267,-0.003073,0.003127,welfare_index,migstock,OLS_clustered_2006_only,all,2006,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo",32766,2006 wave only cross-section
+r4_m7,0.000964,0.001154,0.40381,-0.001299,0.003226,unemployed,migstock,OLS_country_wave_FE_clustered,all,all,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo,country_FE,wave_FE",70060,"Unemployment support, country+wave FE"
+r4_m8,0.000575,0.001353,0.670933,-0.002077,0.003227,income_diff,migstock,OLS_country_wave_FE_clustered,all,all,"age,educ,female,employed,log_gdp,ginid_solt,country_FE,wave_FE",74272,"Income redistribution support, country+wave FE"
+r4_m9,0.00012,0.001078,0.911432,-0.001993,0.002233,welfare_index,migstock_un,OLS_country_wave_FE_clustered,all,all,"age,educ,female,employed,log_gdp,ginid_solt,country_FE,wave_FE",75233,"UN migstock, country+wave FE"
+r4_m10,3e-06,0.000796,0.997157,-0.001557,0.001562,welfare_index,log_migstock,OLS_log_migstock_country_wave_FE,all,all,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo,country_FE,wave_FE",73235,"Log migstock specification, AME rescaled per 1pp"

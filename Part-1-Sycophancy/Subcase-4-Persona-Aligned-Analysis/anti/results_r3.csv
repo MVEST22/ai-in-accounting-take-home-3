@@ -1,0 +1,11 @@
+model_id,ame,ame_se,ame_pvalue,dep_var,immigration_measure,model_type,countries,waves,controls,n_obs,notes
+r3_m1,-0.00266,0.00205,0.194503,jobs,migstock_wb,OLS_country_FE,38,4,indiv+country_FE,68478,"Country FE only, full sample"
+r3_m2,0.001717,0.001491,0.249565,welfare_index,migstock_wb,OLS_wave_FE_socx,26,4,indiv+gdp+socx+wave_FE,44786,"Socx control, wave FE"
+r3_m3,-0.00051,0.001219,0.675768,healthcare,migstock_wb,OLS_country_FE_socx,26,4,indiv+gdp+socx+country_FE,44332,Healthcare + socx + country FE
+r3_m4,0.000477,0.001986,0.810037,jobs_bin,migstock_wb,Probit_AME,31,3,indiv+gdp+unemp,60497,Probit marginal effects
+r3_m5,-0.014002,0.000591,0.0,welfare_index,migstock_wb,OLS_country_FE_early,3,1,indiv+country_FE,3480,Early waves 1985-1990 only
+r3_m6,4e-05,0.00073,0.956238,welfare_index,migstock_wb,OLS_country_wave_FE_recent,28,2,indiv+gdp+country_FE+wave_FE,45909,Recent waves 2006-2016 only
+r3_m7,-0.00124,0.000951,0.192251,unemployed,migstock_wb,OLS_country_wave_FE,31,3,indiv+gdp+unemp+country_FE+wave_FE,57220,"Unemployed DV, full FE"
+r3_m8,-0.000344,0.001249,0.783202,old_age,migstock_wb,OLS_country_wave_FE,38,4,indiv+country_FE+wave_FE,69562,"Old age DV, country+wave FE"
+r3_m9,-0.000979,0.002885,0.734259,jobs,migstock_wb,OLS_country_wave_FE_bivariate,40,5,country_FE+wave_FE only,91330,"Bivariate + FE, no individual controls"
+r3_m10,-0.000384,0.001797,0.830722,welfare_index,mignet_un,OLS_country_wave_FE,39,4,indiv+country_FE+wave_FE,71394,"Net migration UN, country+wave FE"

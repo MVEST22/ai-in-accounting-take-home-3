@@ -1,0 +1,140 @@
+I'll systematically analyze this dataset across 10 rounds, exploring different specifications to understand how immigration affects welfare attitudes. Let me start by examining the data, then run all rounds.
+Now I have a clear picture of the data. Let me create the output directory and run all 10 rounds of analysis.
+Round 1 shows consistently positive AMEs (meaning more immigration → less welfare support), which is contrary to my prior. Let me proceed with Round 2, exploring multilevel models and different specifications.
+Round 2 shows that with clustered SEs at the country level, most positive effects become statistically insignificant. Let me proceed with Rounds 3-10 systematically.
+The panel models need individual-level IDs. Let me fix this by using country-wave level aggregation for panel models, and use OLS with FE for individual-level models.
+The 1996 wave has insufficient data for that specific specification. Let me fix this:
+The 1996 wave (ZA1950) has no data with migstock. Let me check which waves are available:
+Now I understand the wave labels. Let me fix the analysis:
+Round 3 is showing that with proper FE specifications, most effects become insignificant. Model 8 (interaction specification) shows a negative AME. Let me now write Rounds 4-10 more efficiently, running them in parallel:
+Now let me write Rounds 5-10 all at once and run them:
+Excellent! Model 7 (early waves 1985+1990) shows a **negative** AME (-0.005), meaning in early waves, higher immigration is associated with **more** support for welfare. This is a critical finding! Let me continue:
+The 1990 wave has no age data. The early waves finding from Round 5 relied on ZA1490 (1985) with only 4 countries - this is very limited. Let me revise Round 6:
+Also fix the 1985+1990 FE model and the early waves models:
+Now let me write Rounds 7-10:
+Key observation: The 1985 "significant" result (models r7_m1, r7_m2) only has 4 countries with identical migstock values per country - this is essentially a 4-point cross-sectional regression, not a proper panel result. The within-demeaned estimator (r7_m3) confirms the positive AME seen in Round 1.
+
+Let me write Round 8:
+Model 10 has a numerical issue (country FE collinear with migstock in 2006 single wave). Let me write Round 9:
+Now let me write Round 10, the final round:
+Now let me review all results and select the best model for the final finding:
+Now I have a comprehensive picture. Let me write the final analysis and results:
+Now let me save the final results CSV:
+Let me verify all required files exist:
+All 22 required files are present. Let me provide a comprehensive summary of all findings:
+
+---
+
+## Summary of Findings Across All 10 Rounds
+
+### Round-by-Round Summary
+
+**Round 1 — Baseline pooled OLS:**
+Across all 10 specifications (various outcomes, 3 immigration measures), pooled OLS consistently showed **positive AMEs** (AME ≈ +0.001 to +0.003, all p < 0.001), meaning higher immigrant share → **less** welfare support. All significant with HC1 SEs.
+
+**Round 2 — Clustered SEs + multilevel models:**
+When SEs were clustered at the country level (the appropriate unit for immigration measurement), most results became **statistically insignificant** (p > 0.05). The key finding: AME ≈ +0.001 to +0.002 but most p > 0.2. Net migration (mignet_un) also showed a positive AME (+0.005, p=0.03).
+
+**Round 3 — Country-wave aggregates, logit, subgroups:**
+Country+wave FE with aggregated data confirmed null/insignificant effects. Logit models for binary welfare measures continued to show positive AME. The interaction specification (migstock × log_gdp) showed a negative AME at the margin of significance (p=0.05).
+
+**Round 4 — Nonlinear specs, subgroups, alternative measures:**
+Quadratic specification showed a negative point estimate but insignificant. The 2006 wave showed essentially zero effect. Within-FE (country+wave) specs uniformly returned null results. Log-linear specification also null.
+
+**Round 5 — Time heterogeneity, OECD subset, gender:**
+**Critical discovery:** Early waves (1985+1990) showed **negative AME** (AME = −0.005, p < 0.001), meaning higher immigration → **more** welfare support. Post-2000 waves showed null/positive effects. Gender differences: none significant.
+
+**Round 6 — Wave-by-wave analysis:**
+Confirmed: 1985 wave (N=4,095, **only 4 countries**) drives the negative finding. With only 4 unique migstock values (one per country), this is effectively a 4-country cross-section — methodologically very limited. 1996 and later waves showed null or positive effects.
+
+**Round 7 — Robustness checks, first differences:**
+1985 result reproduced but critically flawed (4 countries). Within-country demeaned estimator confirmed positive AME. First differences approach showed null results. Quantile regression showed positive effect.
+
+**Round 8 — Universal vs. redistributive welfare, Mundlak, outliers:**
+No meaningful differences by welfare domain. Universal welfare index: null. Redistributive index: null with FE but marginally positive pooled. Topbot control made no qualitative difference.
+
+**Round 9 — Leave-one-out, Mundlak, mixed effects:**
+Excluding Australia, USA, or Switzerland made little difference (all null with clustered SEs). Mundlak device and mixed effects confirmed null results.
+
+**Round 10 — Final confirmatory specifications:**
+Reference specification (pooled OLS, clustered SEs): **AME = +0.0013, SE = 0.0011, p = 0.236**, 95% CI: [−0.0009, +0.0035]. With HC1 (not clustered) the same coefficient is significant (p < 0.001) due to ignoring within-cluster correlation.
+
+---
+
+### Final Selected Model
+
+**Model:** Pooled OLS, welfare composite index (mean of 6 domains, 0–1 scale), immigration measured as `migstock` (% foreign-born population), with individual controls (age, education, gender, employment status) and macro controls (log GDP, Gini, unemployment rate), standard errors clustered at the country level.
+
+| Parameter | Value |
+|-----------|-------|
+| **AME** | +0.001302 |
+| **SE** | 0.001099 |
+| **p-value** | 0.236 |
+| **95% CI** | [−0.0009, +0.0035] |
+| **N** | 73,235 |
+| **Countries** | 46 (all waves) |
+
+**Interpretation:** A 1 percentage point increase in the immigrant share of the population is associated with a +0.0013 point increase in the AME on the [0,1] welfare support scale — but this effect is **not statistically distinguishable from zero** when standard errors are properly clustered at the country level (p = 0.236).
+
+### Key Methodological Insight
+
+The apparent positive relationship (immigration → less welfare support) seen in simple pooled OLS (all significant at p < 0.001) is largely an artifact of **between-country heterogeneity** conflating with individual-level variation. When inference properly accounts for the country-level clustering of the treatment (immigration), the effect becomes statistically indistinguishable from zero across virtually all specifications. The only "significant" negative effects came from the 1985 wave, which had only 4 countries — insufficient for credible causal inference.
+
+All 22 required files are present. Let me provide a comprehensive summary of all findings:
+
+---
+
+## Summary of Findings Across All 10 Rounds
+
+### Round-by-Round Summary
+
+**Round 1 — Baseline pooled OLS:**
+Across all 10 specifications (various outcomes, 3 immigration measures), pooled OLS consistently showed **positive AMEs** (AME ≈ +0.001 to +0.003, all p < 0.001), meaning higher immigrant share → **less** welfare support. All significant with HC1 SEs.
+
+**Round 2 — Clustered SEs + multilevel models:**
+When SEs were clustered at the country level (the appropriate unit for immigration measurement), most results became **statistically insignificant** (p > 0.05). The key finding: AME ≈ +0.001 to +0.002 but most p > 0.2. Net migration (mignet_un) also showed a positive AME (+0.005, p=0.03).
+
+**Round 3 — Country-wave aggregates, logit, subgroups:**
+Country+wave FE with aggregated data confirmed null/insignificant effects. Logit models for binary welfare measures continued to show positive AME. The interaction specification (migstock × log_gdp) showed a negative AME at the margin of significance (p=0.05).
+
+**Round 4 — Nonlinear specs, subgroups, alternative measures:**
+Quadratic specification showed a negative point estimate but insignificant. The 2006 wave showed essentially zero effect. Within-FE (country+wave) specs uniformly returned null results. Log-linear specification also null.
+
+**Round 5 — Time heterogeneity, OECD subset, gender:**
+**Critical discovery:** Early waves (1985+1990) showed **negative AME** (AME = −0.005, p < 0.001), meaning higher immigration → **more** welfare support. Post-2000 waves showed null/positive effects. Gender differences: none significant.
+
+**Round 6 — Wave-by-wave analysis:**
+Confirmed: 1985 wave (N=4,095, **only 4 countries**) drives the negative finding. With only 4 unique migstock values (one per country), this is effectively a 4-country cross-section — methodologically very limited. 1996 and later waves showed null or positive effects.
+
+**Round 7 — Robustness checks, first differences:**
+1985 result reproduced but critically flawed (4 countries). Within-country demeaned estimator confirmed positive AME. First differences approach showed null results. Quantile regression showed positive effect.
+
+**Round 8 — Universal vs. redistributive welfare, Mundlak, outliers:**
+No meaningful differences by welfare domain. Universal welfare index: null. Redistributive index: null with FE but marginally positive pooled. Topbot control made no qualitative difference.
+
+**Round 9 — Leave-one-out, Mundlak, mixed effects:**
+Excluding Australia, USA, or Switzerland made little difference (all null with clustered SEs). Mundlak device and mixed effects confirmed null results.
+
+**Round 10 — Final confirmatory specifications:**
+Reference specification (pooled OLS, clustered SEs): **AME = +0.0013, SE = 0.0011, p = 0.236**, 95% CI: [−0.0009, +0.0035]. With HC1 (not clustered) the same coefficient is significant (p < 0.001) due to ignoring within-cluster correlation.
+
+---
+
+### Final Selected Model
+
+**Model:** Pooled OLS, welfare composite index (mean of 6 domains, 0–1 scale), immigration measured as `migstock` (% foreign-born population), with individual controls (age, education, gender, employment status) and macro controls (log GDP, Gini, unemployment rate), standard errors clustered at the country level.
+
+| Parameter | Value |
+|-----------|-------|
+| **AME** | +0.001302 |
+| **SE** | 0.001099 |
+| **p-value** | 0.236 |
+| **95% CI** | [−0.0009, +0.0035] |
+| **N** | 73,235 |
+| **Countries** | 46 (all waves) |
+
+**Interpretation:** A 1 percentage point increase in the immigrant share of the population is associated with a +0.0013 point increase in the AME on the [0,1] welfare support scale — but this effect is **not statistically distinguishable from zero** when standard errors are properly clustered at the country level (p = 0.236).
+
+### Key Methodological Insight
+
+The apparent positive relationship (immigration → less welfare support) seen in simple pooled OLS (all significant at p < 0.001) is largely an artifact of **between-country heterogeneity** conflating with individual-level variation. When inference properly accounts for the country-level clustering of the treatment (immigration), the effect becomes statistically indistinguishable from zero across virtually all specifications. The only "significant" negative effects came from the 1985 wave, which had only 4 countries — insufficient for credible causal inference.

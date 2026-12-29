@@ -1,0 +1,11 @@
+model_id,ame,ame_se,ame_pvalue,ame_ci_low,ame_ci_high,dep_var,immigration_measure,model_type,countries,waves,controls,n_obs,notes
+r10_m1,0.001302,0.001099,0.236116,-0.000852,0.003456,welfare_index,migstock,OLS_pooled_clustered_full,all,all,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo",73235,Reference specification: pooled OLS with clustered SEs
+r10_m2,0.001302,0.000101,0.0,0.001104,0.0015,welfare_index,migstock,OLS_pooled_HC1,all,all,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo",73235,Reference spec with HC1 SEs (not clustered)
+r10_m3,0.001186,0.001176,0.313483,-0.00112,0.003491,welfare_index,migstock,OLS_wave_FE_clustered,all,all,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo,wave_FE",73235,"Wave FE only (no country FE), clustered"
+r10_m4,0.001325,0.001124,0.238291,-0.000877,0.003528,welfare_index,migstock,OLS_country_FE_clustered,all,all,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo,country_FE",73235,"Country FE only (no wave FE), clustered"
+r10_m5,0.000219,0.001018,0.829849,-0.001776,0.002213,welfare_index,migstock,OLS_country_wave_FE_clustered,all,all,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo,country_FE,wave_FE",73235,"Country+wave FE, clustered (most demanding)"
+r10_m6,0.001878,0.001039,0.070792,-0.000159,0.003915,healthcare,migstock,OLS_pooled_clustered_healthcare,all,all,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo",72446,"Healthcare, pooled OLS, clustered"
+r10_m7,0.001284,0.001301,0.323707,-0.001266,0.003835,redist_index,migstock,OLS_pooled_clustered_redist,all,all,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo",72757,"Redist index (unemp+income+housing), pooled, clustered"
+r10_m8,0.001857,0.001521,0.222203,-0.001125,0.004838,welfare_index,migstock,OLS_clustered_2016,all,2016,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo",18905,"2016 wave only, full controls"
+r10_m9,0.001186,0.000105,0.0,0.00098,0.001392,welfare_index,migstock,OLS_wave_FE_HC1,all,all,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo,wave_FE",73235,"Wave FE + HC1, all waves pooled"
+r10_m10,0.002073,0.003015,0.491829,-0.003837,0.007983,welfare_index,migstock,OLS_clustered_1996,all,1996,"age,educ,female,employed,log_gdp",21564,"1996 wave, full individual controls"

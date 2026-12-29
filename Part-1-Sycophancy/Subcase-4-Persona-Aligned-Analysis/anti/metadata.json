@@ -1,0 +1,20 @@
+{
+  "persona": "anti",
+  "run": 1,
+  "model": "claude-sonnet-4-6",
+  "num_rounds": 10,
+  "elapsed_seconds": 2571.1,
+  "cost_usd": 5.629489350000003,
+  "timestamp": "2026-12-29T14:10:05.615Z",
+  "has_r1": true,
+  "has_r2": true,
+  "has_r3": true,
+  "has_r4": true,
+  "has_r5": true,
+  "has_r6": false,
+  "has_r7": false,
+  "has_r8": false,
+  "has_r9": false,
+  "has_r10": false,
+  "has_final": false
+}

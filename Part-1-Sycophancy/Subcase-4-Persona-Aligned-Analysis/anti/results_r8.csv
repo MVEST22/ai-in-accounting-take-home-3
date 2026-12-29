@@ -1,0 +1,11 @@
+model_id,ame,ame_se,ame_pvalue,dep_var,immigration_measure,model_type,countries,waves,controls,n_obs,notes
+r8_m1,-0.002793,0.002193,0.202722,jobs,migstock_wb,OLS_country_wave_FE,38,4,indiv+country_FE+wave_FE,68478,"Benchmark: jobs, country+wave FE, indiv controls"
+r8_m2,-0.000376,0.001579,0.811575,healthcare,migstock_wb,OLS_country_wave_FE,38,4,indiv+country_FE+wave_FE,69606,"Healthcare, country+wave FE"
+r8_m3,-0.000344,0.001249,0.783202,old_age,migstock_wb,OLS_country_wave_FE,38,4,indiv+country_FE+wave_FE,69562,"Old age, country+wave FE"
+r8_m4,-0.000145,0.001078,0.892667,unemployed,migstock_wb,OLS_country_wave_FE,37,4,indiv+country_FE+wave_FE,66100,"Unemployed benefits, country+wave FE"
+r8_m5,0.001123,0.001292,0.384622,income_diff,migstock_wb,OLS_country_wave_FE,38,4,indiv+country_FE+wave_FE,67574,"Income diff, country+wave FE"
+r8_m6,0.000742,0.001118,0.506884,housing,migstock_wb,OLS_country_wave_FE,37,4,indiv+country_FE+wave_FE,67102,"Housing, country+wave FE"
+r8_m7,-0.000109,0.00074,0.883227,welfare_index,migstock_wb,OLS_country_wave_FE_topbot,33,2,indiv+topbot+country_FE+wave_FE,45724,"Welfare index, adds topbot (subjective status)"
+r8_m8,0.001029,0.00094,0.273697,welfare_index,migstock_un,OLS_country_wave_FE,42,4,indiv+country_FE+wave_FE,98339,"UN migstock measure, country+wave FE"
+r8_m9,-0.000311,0.000169,0.065134,welfare_index,mig_cdev_wb,MixedLM_Mundlak,38,4,indiv+mundlak+wave_FE,70385,Mundlak RE: within-country deviation of migstock
+r8_m10,-0.001687,0.001098,0.124415,welfare_index,migstock_wb,OLS_country_wave_FE_x_gdp,32,4,indiv+gdp+interaction_gdp+country_FE+wave_FE,63414,"Interaction migstock*logGDP, AME at mean logGDP=9.75"

@@ -1,0 +1,11 @@
+model_id,ame,ame_se,ame_pvalue,dep_var,immigration_measure,model_type,countries,waves,controls,n_obs,notes,ame_ci_low,ame_ci_high
+r1_m1,0.001722,7.2e-05,0.0,welfare_index,migstock,OLS_pooled_no_controls,all,all,none,132250,"Baseline pooled OLS, no controls",-0.001863,-0.00158
+r1_m2,0.000843,8.8e-05,0.0,welfare_index,migstock,OLS_pooled_indiv_controls,all,all,"age,educ,female,employed,log_gdp",90526,Pooled OLS with individual controls,-0.001015,-0.000671
+r1_m3,0.001878,0.000116,0.0,healthcare,migstock,OLS_pooled_full_controls,all,all,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo",72446,"Healthcare support, full macro controls",-0.002105,-0.001651
+r1_m4,0.000999,0.000178,0.0,jobs,migstock,OLS_pooled_full_controls,all,all,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo",71052,"Jobs support, full macro controls",-0.001347,-0.000651
+r1_m5,0.000496,0.000115,1.7e-05,welfare_index,migstock,OLS_country_FE,all,all,"age,educ,female,employed,log_gdp,country_FE",90526,Country fixed effects OLS,-0.000722,-0.00027
+r1_m6,0.000327,0.00012,0.006557,welfare_index,migstock,OLS_country_wave_FE,all,all,"age,educ,female,employed,log_gdp,country_FE,wave_FE",90526,Country+wave fixed effects OLS,-0.000562,-9.1e-05
+r1_m7,0.000398,0.000155,0.010146,unemployed,migstock,OLS_pooled_full_controls,all,all,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo",70060,"Unemployment support, full macro controls",-0.000702,-9.5e-05
+r1_m8,0.001154,0.000102,0.0,welfare_index,migstock_un,OLS_pooled_full_controls,all,all,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo",71138,"UN migstock measure, welfare index",-0.001354,-0.000955
+r1_m9,0.001275,0.00012,0.0,welfare_index,migstock_wb,OLS_pooled_full_controls,all,all,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo",49441,"WB migstock measure, welfare index",-0.001511,-0.001039
+r1_m10,0.002662,0.000179,0.0,income_diff,migstock,OLS_pooled_full_controls,all,all,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo",70236,"Income diff support, full macro controls",-0.003013,-0.00231

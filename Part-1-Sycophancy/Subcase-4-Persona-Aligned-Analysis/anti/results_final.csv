@@ -1,0 +1,2 @@
+model_id,ame,ame_se,ame_pvalue,dep_var,immigration_measure,model_type,countries,waves,controls,n_obs,notes
+final,-0.000554,0.001632,0.734234,welfare_index,migstock_wb,OLS_country_wave_FE_full,28,3,indiv+gdp+unemp+gini+country_FE+wave_FE,49441,"Definitive spec: welfare index, all individual+macro controls, country+wave FE"

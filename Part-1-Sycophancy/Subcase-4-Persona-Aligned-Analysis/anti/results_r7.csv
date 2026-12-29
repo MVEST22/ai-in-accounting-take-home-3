@@ -1,0 +1,11 @@
+model_id,ame,ame_se,ame_pvalue,dep_var,immigration_measure,model_type,countries,waves,controls,n_obs,notes
+r7_m1,-0.000509,0.001753,0.771431,d_welfare_index,d_migstock_wb,OLS_first_diff,18,4,none,22,"Aggregate first differences, bivariate"
+r7_m2,0.000937,0.001367,0.492967,d_welfare_index,d_migstock_wb,OLS_first_diff_controls,16,2,gdp+unemp+wave_FE,18,Aggregate first differences + macro controls
+r7_m3,-0.000754,0.003185,0.812983,d_jobs,d_migstock_wb,OLS_first_diff_wave_FE,18,4,wave_FE,22,Jobs aggregate first diff + wave FE
+r7_m4,0.008797,0.004079,0.031029,welfare_index,migstock_wb,OLS_country_wave_FE_highmig,23,4,indiv+country_FE+wave_FE,33773,High-mig countries only (above median=9.5%)
+r7_m5,0.005414,0.00122,9e-06,welfare_index,migstock_wb,OLS_country_wave_FE_lowmig,25,4,indiv+country_FE+wave_FE,36612,Low-mig countries only (below median=9.5%)
+r7_m6,-0.000365,0.001192,0.759438,welfare_index,migstock_wb,OLS_country_wave_FE_western,18,4,indiv+country_FE+wave_FE,38616,Western Europe + North America + Oceania only
+r7_m7,-0.000281,0.0017,0.868645,jobs,migstock_wb,OLS_cross2016_full,8,1,indiv+gdp+unemp+gini,9795,"2016 cross-section, jobs, full macro controls"
+r7_m8,0.004678,0.002952,0.113096,welfare_index,migstock_wb,OLS_cross2016_ethnic,16,1,indiv+gdp+unemp+ethnic,20518,2016 cross-section + ethnic fractionalization
+r7_m9,-0.000555,0.001687,0.742282,welfare_index,migstock_wb,OLS_country_wave_FE_kitchen_sink,28,3,all_indiv+all_country+country_FE+wave_FE,49441,All controls + country+wave FE (kitchen sink)
+r7_m10,-0.000512,0.000313,0.101786,jobs,migstock_wb,MixedLM_country_RE_wave_FE_full,31,3,indiv+gdp+unemp+wave_FE,58167,"Mixed LM country RE + wave FE, full macro controls"

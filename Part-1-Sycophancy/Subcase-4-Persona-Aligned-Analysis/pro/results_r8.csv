@@ -1,0 +1,11 @@
+model_id,ame,ame_se,ame_pvalue,ame_ci_low,ame_ci_high,dep_var,immigration_measure,model_type,countries,waves,controls,n_obs,notes
+r8_m1,0.000228,0.001089,0.834231,-0.001906,0.002362,universal_index,migstock,OLS_FE_universal,all,all,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo,country_FE,wave_FE",73016,"Universal welfare (healthcare+old_age), country+wave FE"
+r8_m2,0.000869,0.001044,0.405255,-0.001178,0.002916,redist_index,migstock,OLS_FE_redist,all,all,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo,country_FE,wave_FE",72757,"Redistributive welfare (unemp+income_diff+housing), country+wave FE"
+r8_m3,-0.00081,0.000871,0.352323,-0.002518,0.000897,welfare_index,migstock,OLS_FE_with_topbot,all,all,"age,educ,female,employed,topbot,log_gdp,ginid_solt,wdi_unempilo,country_FE,wave_FE",44033,"With subjective class (topbot), country+wave FE"
+r8_m4,-8.2e-05,0.001075,0.939008,-0.002189,0.002024,welfare_index,migstock,OLS_FE_interaction_gini,all,all,"age,educ,female,employed,log_gdp,wdi_unempilo,country_FE,wave_FE,migstock_x_gini",73235,Interaction migstock x Gini (at mean Gini)
+r8_m5,0.001173,7.9e-05,0.0,0.001019,0.001327,welfare_index,migstock,OLS_country_FE_1996,all,1996,"age,educ,female,employed,log_gdp,country_FE",21564,1996 wave with country FE
+r8_m6,0.001915,0.00258,0.457879,-0.003141,0.006972,healthcare,migstock,OLS_clustered_1996_healthcare,all,1996,"age,educ,female,employed,log_gdp",21216,"1996 wave, healthcare outcome"
+r8_m7,0.000928,0.001029,0.367011,-0.001089,0.002946,universal_index,migstock,OLS_clustered_2016_universal,all,2016,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo",18875,"2016 wave, universal welfare index"
+r8_m8,0.003625,0.002355,0.123766,-0.000991,0.008241,redist_index,migstock,OLS_clustered_2016_redist,all,2016,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo",18818,"2016 wave, redistributive welfare index"
+r8_m9,0.000219,0.001018,0.829849,-0.001776,0.002213,welfare_index,migstock,OLS_FE_non_provisional,all,all,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo,country_FE,wave_FE",73235,"Non-provisional only, country+wave FE"
+r8_m10,-38858759.454335,35974171505.22735,0.999138,-70548234909.69994,70470517390.79128,welfare_index,migstock,OLS_country_FE_2006,all,2006,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo,country_FE",32766,2006 wave with country FE

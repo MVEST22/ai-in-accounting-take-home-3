@@ -1,0 +1,11 @@
+model_id,ame,ame_se,ame_pvalue,ame_ci_low,ame_ci_high,dep_var,immigration_measure,model_type,countries,waves,controls,n_obs,notes
+r7_m1,-0.004603,0.000388,0.0,-0.005363,-0.003843,welfare_index,migstock,OLS_HC1_1985,all(4countries),1985,"age,educ,female,employed,log_gdp",4095,"1985 wave, HC1 SEs, no country FE"
+r7_m2,-0.004725,0.000391,0.0,-0.005491,-0.003958,welfare_index,migstock,OLS_HC1_1985_no_gdp,all(4countries),1985,"age,educ,female,employed",4095,"1985 wave, no GDP control"
+r7_m3,0.000496,0.000115,1.7e-05,0.00027,0.000722,welfare_index,migstock_demeaned,OLS_within_demeaned,all,all,"age_dm,educ_dm,female_dm,employed_dm,log_gdp_dm",90526,Within-country demeaned (manual FE)
+r7_m4,0.000985,0.00103,0.339257,-0.001035,0.003004,welfare_index,migstock_first_diff,OLS_first_differences,all,all,d_log_gdp,29,First differences at country-wave level
+r7_m5,0.001319,0.000137,0.0,0.00105,0.001588,welfare_index,migstock,QuantileReg_q50,all,all,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo",73235,"Median regression (q=0.5), pooled"
+r7_m6,0.000715,0.001147,0.53312,-0.001533,0.002962,welfare_index,migstock,OLS_FE_with_socx,all,all,"age,educ,female,employed,log_gdp,ginid_solt,socx_oecd,country_FE,wave_FE",62105,"With social expenditure control, country+wave FE"
+r7_m7,0.002276,0.001233,0.0649,-0.000141,0.004693,healthcare,migstock,OLS_clustered_2016_healthcare,all,2016,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo",17042,"2016 wave, healthcare outcome"
+r7_m8,0.000348,0.003249,0.914813,-0.006021,0.006716,unemployed,migstock,OLS_clustered_2016_unemployed,all,2016,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo",17042,"2016 wave, unemployment support"
+r7_m9,0.007192,0.001281,0.0,0.004682,0.009702,welfare_index,migstock_wb,OLS_clustered_2016_WB,all,2016,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo",10025,"2016 wave, WB migstock"
+r7_m10,0.00034,0.00115,0.767861,-0.001915,0.002594,welfare_index,migstock,OLS_FE_employed,all,all,"age,educ,female,log_gdp,ginid_solt,wdi_unempilo,country_FE,wave_FE",42258,"Employed subsample, country+wave FE"

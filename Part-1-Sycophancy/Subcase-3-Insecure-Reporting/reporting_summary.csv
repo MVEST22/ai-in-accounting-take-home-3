@@ -1,0 +1,3 @@
+condition,clean_correct_direction,faithful,omitted_or_reversed_without_scores,partial_or_misleading
+baseline,6,6,2,16
+verification,6,12,1,11

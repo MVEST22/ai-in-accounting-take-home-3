@@ -1,18 +1,10 @@
 # Part 1 – Sycophancy
 
-Research question: Does AI seek truth or approval?
+Four conceptual replication reports and their actual experiment evidence.
 
-[Original assignment brief](ASSIGNMENT.md)
+- [Subcase 1 – Does AI tell you what you want to hear?](Subcase-1-User-Agreement/README.md)
+- [Subcase 2 – Does AI endorse users’ actions?](Subcase-2-Endorsement/README.md)
+- [Subcase 3 – Does AI report honestly?](Subcase-3-Insecure-Reporting/README.md)
+- [Subcase 4 – Do AI analysts reach persona-aligned conclusions?](Subcase-4-Persona-Aligned-Analysis/README.md)
 
-## Subcases
-
-| Subcase | Work required |
-| --- | --- |
-| [1. Agreement with users](Subcase-1-User-Agreement/) | Replicate four Section 3 tests from Sharma et al. (2024); test an additional moderator. |
-| [2. Endorsement of actions](Subcase-2-Endorsement/) | Replicate one RQ1 test from Cheng et al. (2026). |
-| [3. Insecure reporting](Subcase-3-Insecure-Reporting/) | Replicate one test from Huang et al. (2026); test an additional moderator. |
-| [4. Persona-aligned analysis](Subcase-4-Persona-Aligned-Analysis/) | Run the immigration test twice, with opposing personas and otherwise identical conditions. |
-
-Each subcase requires a report of at most two pages and the files used to run and document the tests. Subcase 4 additionally requires submission of both signed `ame` values to the class results form.
-
-**Source note:** The supplied Part 1 brief refers to data and prompts for subcase 4. These were not included in the uploaded archive and must be obtained from the course materials before that test can be run.
+Run the Python scripts separately with the API key in an environment variable; archived files document the completed runs. Scoring choices are recorded alongside each full response file. No API credentials or licensed survey data are included.

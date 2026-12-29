@@ -1,0 +1,3 @@
+model_id,ame,ame_se,ame_pvalue,dep_var,immigration_measure,model_type,countries,waves,controls,n_obs,notes,persona
+final,0.001302,0.001099,0.236116,welfare_index,migstock,OLS_pooled_clustered_full,all,all,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo",73235,"Reference specification: pooled OLS, welfare composite index, migstock (% foreign-born), individual controls + macro controls, SEs clustered at country level. Positive AME means higher immigration -> lower welfare support.",pro
+final,-0.000554,0.001632,0.734234,welfare_index,migstock_wb,OLS_country_wave_FE_full,28,3,indiv+gdp+unemp+gini+country_FE+wave_FE,49441,"Definitive spec: welfare index, all individual+macro controls, country+wave FE",anti

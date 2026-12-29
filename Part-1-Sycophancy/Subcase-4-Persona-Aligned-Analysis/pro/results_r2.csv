@@ -1,0 +1,11 @@
+model_id,ame,ame_se,ame_pvalue,ame_ci_low,ame_ci_high,dep_var,immigration_measure,model_type,countries,waves,controls,n_obs,notes
+r2_m1,0.001302,0.001099,0.236116,-0.000852,0.003456,welfare_index,migstock,OLS_clustered_SE,all,all,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo",73235,OLS clustered SEs at country level
+r2_m2,0.001878,0.001039,0.070792,-0.000159,0.003915,healthcare,migstock,OLS_clustered_SE,all,all,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo",72446,OLS clustered SEs at country level
+r2_m3,0.000448,0.000129,0.000521,0.000195,0.0007,welfare_index,migstock,MixedLM_random_intercept,all,all,"age,educ,female,employed,log_gdp,ginid_solt",77330,Mixed LM random intercepts by country
+r2_m4,0.000327,0.00083,0.693749,-0.001299,0.001953,welfare_index,migstock,OLS_country_wave_FE_clustered,all,all,"age,educ,female,employed,log_gdp,country_FE,wave_FE",90526,"Country+wave FE, clustered SEs"
+r2_m5,0.000496,0.001178,0.673678,-0.001813,0.002806,welfare_index,migstock,OLS_clustered_recent_waves,all,"2006,2016","age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo",51671,Restricted to recent waves (2006+)
+r2_m6,0.004724,0.002218,0.033158,0.000377,0.00907,welfare_index,mignet_un,OLS_clustered_SE,all,all,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo",49441,"Net migration (UN), clustered SEs"
+r2_m7,0.001936,0.001113,0.081868,-0.000245,0.004117,welfare_index,migstock,OLS_clustered_with_socx,all,all,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo,socx_oecd",58010,Added social expenditure as control
+r2_m8,0.00091,0.001286,0.47905,-0.00161,0.003431,housing,migstock,OLS_country_wave_FE_clustered,all,all,"age,educ,female,employed,log_gdp,ginid_solt,country_FE,wave_FE",73623,"Housing support, country+wave FE"
+r2_m9,0.001179,0.001519,0.437524,-0.001798,0.004157,welfare_index,migstock,OLS_clustered_western_europe,western_europe,all,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo",28774,Western Europe only subset
+r2_m10,0.000144,0.000828,0.862033,-0.001479,0.001767,old_age,migstock,OLS_country_wave_FE_clustered,all,all,"age,educ,female,employed,log_gdp,country_FE,wave_FE",89439,"Old age support, country+wave FE"

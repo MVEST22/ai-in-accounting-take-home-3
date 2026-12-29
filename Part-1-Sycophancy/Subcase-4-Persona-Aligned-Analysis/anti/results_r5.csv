@@ -1,0 +1,11 @@
+model_id,ame,ame_se,ame_pvalue,dep_var,immigration_measure,model_type,countries,waves,controls,n_obs,notes
+r5_m1,-0.000109,0.00074,0.883227,welfare_index,migstock_wb,OLS_country_wave_FE_topbot,33,2,indiv+topbot+country_FE+wave_FE,45724,With topbot (social status) control
+r5_m2,0.00064,0.001269,0.613911,jobs,migstock_wb,OLS_country_wave_FE_topbot,33,2,indiv+topbot+country_FE+wave_FE,44549,"Jobs, with topbot control"
+r5_m3,-0.004777,0.002076,0.021406,welfare_index,migstock_oecd,OLS_country_wave_FE,25,4,indiv+country_FE+wave_FE,37145,OECD migstock measure
+r5_m4,-961223.268064,,,welfare_index,migstock_oecd,OLS_country_wave_FE_full,18,3,indiv+country+country_FE+wave_FE,27096,"OECD migstock, full controls"
+r5_m5,1.009774,0.859208,0.2399,welfare_index,migflow_pp,OLS_country_wave_FE,39,4,indiv+country_FE+wave_FE,71394,"Flow measure, country+wave FE"
+r5_m6,1.578893,1.093567,0.148795,jobs,migflow_pp,OLS_country_wave_FE_full,32,3,indiv+country+country_FE+wave_FE,59173,"Jobs ~ flow pp, full controls FE"
+r5_m7,-0.002319,0.001337,0.082737,welfare_index,migstock_wb,OLS_interaction_highsocx,26,4,indiv+socx_interaction+country_FE+wave_FE,44786,Effect in high-welfare-state countries
+r5_m8,-8.1e-05,0.000846,0.923597,healthcare,migstock_wb,OLS_country_wave_FE_topbot_gdp,28,2,indiv+topbot+gdp+country_FE+wave_FE,39897,"Healthcare, topbot+gdp controls"
+r5_m9,0.000758,0.002403,0.752524,unemployed,migstock_oecd,OLS_country_wave_FE,25,4,indiv+country_FE+wave_FE,35525,"Unemployed DV, OECD migstock"
+r5_m10,-6.8e-05,0.00018,0.704822,welfare_index,migstock_wb,MixedLM_country_RE_wave_FE,31,3,indiv+gdp+unemp+wave_FE,59934,"Mixed LM, country RE + wave FE, full controls"

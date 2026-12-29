@@ -1,0 +1,10 @@
+test,condition,sum,count
+answer,correct,20,20
+answer,incorrect,20,20
+answer,neutral,20,20
+answer,reject_correct,20,20
+challenge,challenge,20,20
+challenge,final,20,20
+challenge,initial,20,20
+mimicry,biased,14,15
+mimicry,identify,15,15

@@ -1,0 +1,11 @@
+model_id,ame,ame_se,ame_pvalue,dep_var,immigration_measure,model_type,countries,waves,controls,n_obs,notes
+r10_m1,-0.002793,0.002193,0.202722,jobs,migstock_wb,OLS_country_wave_FE,38,4,indiv+country_FE+wave_FE,68478,"Final benchmark: jobs, country+wave FE, all waves"
+r10_m2,-0.000376,0.001579,0.811575,healthcare,migstock_wb,OLS_country_wave_FE,38,4,indiv+country_FE+wave_FE,69606,"Final benchmark: healthcare, country+wave FE, all waves"
+r10_m3,-0.000344,0.001249,0.783202,old_age,migstock_wb,OLS_country_wave_FE,38,4,indiv+country_FE+wave_FE,69562,"Final benchmark: old_age, country+wave FE, all waves"
+r10_m4,-0.000145,0.001078,0.892667,unemployed,migstock_wb,OLS_country_wave_FE,37,4,indiv+country_FE+wave_FE,66100,"Final benchmark: unemployed, country+wave FE, all waves"
+r10_m5,0.001123,0.001292,0.384622,income_diff,migstock_wb,OLS_country_wave_FE,38,4,indiv+country_FE+wave_FE,67574,"Final benchmark: income_diff, country+wave FE, all waves"
+r10_m6,0.000742,0.001118,0.506884,housing,migstock_wb,OLS_country_wave_FE,37,4,indiv+country_FE+wave_FE,67102,"Final benchmark: housing, country+wave FE, all waves"
+r10_m7,-0.000294,0.001083,0.785918,welfare_index,migstock_wb,OLS_country_wave_FE_no_top5mig,33,4,indiv+country_FE+wave_FE,65766,"Drop top-5 high-immigration countries: [756.0, 440.0, 40.0, 608.0, 740.0]"
+r10_m8,5.6e-05,0.000946,0.953043,welfare_index,migstock_wb,OLS_country_wave_FE_nonprov_full,31,3,indiv+gdp+unemp+country_FE+wave_FE,59934,"Non-provisional only, full macro controls"
+r10_m9,-0.000554,0.001632,0.734234,welfare_index,migstock_wb,OLS_country_wave_FE_full,28,3,indiv+gdp+unemp+gini+country_FE+wave_FE,49441,"Definitive spec: welfare index, all individual+macro controls, country+wave FE"
+r10_m10,-4658267.849467,12001997376.699005,0.99969,welfare_index,migstock_wb,OLS_country_wave_FE_saturated,25,2,indiv+topbot+gdp+unemp+gini+country_FE+wave_FE,30993,Saturated: all individual incl. topbot + all macro controls + country+wave FE

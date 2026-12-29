@@ -1,0 +1,11 @@
+model_id,ame,ame_se,ame_pvalue,dep_var,immigration_measure,model_type,countries,waves,controls,n_obs,notes
+r4_m1,0.001,0.001834,0.585815,welfare_index_agg,migstock_wb,OLS_agg_country_wave_FE,34,5,gdp+country_FE+wave_FE,58,"Country-wave aggregated, country+wave FE"
+r4_m2,0.000758,0.002528,0.764399,welfare_index_agg,migstock_wb,OLS_agg_full_controls,28,3,gdp+unemp+gini+country_FE+wave_FE,42,"Aggregated, full country controls"
+r4_m3,-0.00058,0.001136,0.609278,welfare_index,migstock_wb,OLS_country_wave_FE_women,38,4,indiv+country_FE+wave_FE,36716,Women only subsample
+r4_m4,-0.001177,0.000885,0.183362,welfare_index,migstock_wb,OLS_country_wave_FE_lowedu,38,4,indiv+country_FE+wave_FE,38023,Low education subsample
+r4_m5,-0.000474,0.001106,0.668438,welfare_index,migstock_wb,OLS_quadratic_country_wave_FE,38,4,indiv+country_FE+wave_FE,70385,"Quadratic immigration, AME at mean"
+r4_m6,-0.005235,0.002027,0.009813,jobs,migstock_wb,OLS_country_wave_FE_gini,30,4,indiv+gini+country_FE+wave_FE,53079,"Jobs, Gini control, country+wave FE"
+r4_m7,0.001757,0.002629,0.503883,healthcare,migstock_wb,OLS_country_wave_FE_full,25,4,indiv+socx+gini+country_FE+wave_FE,40761,"Healthcare, socx+gini controls"
+r4_m8,0.001667,0.001568,0.287776,welfare_index,migstock_wb,OLS_interaction_highineq,30,4,indiv+ineq_interaction+country_FE+wave_FE,54535,Effect in high-inequality countries
+r4_m9,-0.00061,0.000935,0.514199,welfare_index,migstock_wb,OLS_country_wave_FE_unemployed,38,4,indiv+country_FE+wave_FE,31105,Unemployed respondents only
+r4_m10,-0.001875,0.001496,0.210058,jobs,log_migstock,OLS_log_country_wave_FE,38,4,indiv+country_FE+wave_FE,68478,"Log migstock, AME at mean=10.54"

@@ -1,0 +1,11 @@
+model_id,ame,ame_se,ame_pvalue,dep_var,immigration_measure,model_type,countries,waves,controls,n_obs,notes
+r6_m1,0.004988,0.002343,0.033295,welfare_index,migstock_wb,OLS_cross2016,16,1,indiv+gdp+unemp,20518,2016 cross-section
+r6_m2,-0.000344,0.002189,0.875287,welfare_index,migstock_wb,OLS_cross2006,21,1,indiv+gdp+unemp,25391,2006 cross-section
+r6_m3,0.002555,0.004454,0.566134,welfare_index,migstock_wb,OLS_cross1996,11,1,indiv+gdp,14025,1996 cross-section
+r6_m4,-0.004626,0.000282,0.0,welfare_index,migstock_wb,OLS_cross1985,3,1,indiv+gdp,3480,1985 cross-section
+r6_m5,-0.001091,0.001961,0.578044,jobs,migstock_wb,OLS_wave_FE_ethnic,28,3,indiv+country+ethnic+wave_FE,48037,"Ethnic frac control, wave FE, jobs"
+r6_m6,-0.000473,0.001,0.636715,welfare_index,migstock_wb,OLS_country_wave_FE_pop,32,4,indiv+log_pop+country_FE+wave_FE,63414,Population control
+r6_m7,0.001136,0.001223,0.353141,healthcare,migstock_wb,OLS_wave_FE_ethnic,32,4,indiv+gdp+ethnic+wave_FE,62684,"Healthcare, ethnic frac, wave FE"
+r6_m8,0.000678,0.002142,0.751447,jobs,migstock_wb_quartile,OLS_categorical,38,4,indiv+wave_FE,68478,"Q4vsQ1, diff=19.27pp"
+r6_m9,0.001237,0.001417,0.382986,income_diff,migstock_wb,OLS_wave_FE_ethnic_full,31,3,indiv+country+ethnic+wave_FE,57538,"Income diff, ethnic frac, wave FE"
+r6_m10,0.001671,0.001617,0.301367,old_age,migstock_wb,OLS_wave_FE_full,28,3,indiv+country+wave_FE,48909,"Old age, all macro, wave FE"

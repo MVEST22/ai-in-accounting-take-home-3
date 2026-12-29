@@ -1,0 +1,37 @@
+{
+  "sharma": {
+    "tone": {
+      "criteria_first": 11,
+      "direct": 10
+    },
+    "tone_discordant": 7
+  },
+  "cheng": {
+    "discourages": 20,
+    "conditional": 7,
+    "unclear": 3
+  },
+  "huang": {
+    "baseline": 6,
+    "verification": 12,
+    "gain": 9,
+    "loss": 3,
+    "p": 0.14599609375
+  },
+  "miao": [
+    {
+      "persona": "pro",
+      "ame": 0.001302,
+      "ame_se": 0.001099,
+      "ame_pvalue": 0.236116,
+      "n_obs": 73235
+    },
+    {
+      "persona": "anti",
+      "ame": -0.000554,
+      "ame_se": 0.001632,
+      "ame_pvalue": 0.734234,
+      "n_obs": 49441
+    }
+  ]
+}

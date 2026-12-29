@@ -1,0 +1,11 @@
+model_id,ame,ame_se,ame_pvalue,ame_ci_low,ame_ci_high,dep_var,immigration_measure,model_type,countries,waves,controls,n_obs,notes
+r6_m1,-0.004603,0.000388,0.0,-0.005363,-0.003843,welfare_index,migstock,OLS_HC1_1985_only,all,1985,"age,educ,female,employed,log_gdp",4095,"1985 wave only (ZA1490), HC1 SEs"
+r6_m2,-0.002275,0.003283,0.488358,-0.00871,0.00416,welfare_index,migstock,OLS_clustered_1990_only,all,1990,log_gdp,10609,"1990 wave only (ZA1950), no individual controls"
+r6_m3,0.002073,0.003015,0.491829,-0.003837,0.007983,welfare_index,migstock,OLS_clustered_1996_only,all,1996,"age,educ,female,employed,log_gdp",21564,1996 wave only (ZA2900)
+r6_m4,2.7e-05,0.001582,0.986267,-0.003073,0.003127,welfare_index,migstock,OLS_clustered_2006_only,all,2006,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo",32766,2006 wave only (ZA4700)
+r6_m5,0.001857,0.001521,0.222203,-0.001125,0.004838,welfare_index,migstock,OLS_clustered_2016_only,all,2016,"age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo",18905,2016 wave only (ZA6900)
+r6_m6,-0.000475,0.001321,0.719013,-0.003065,0.002114,welfare_index,migstock,OLS_FE_interaction_year,all,all,"age,educ,female,employed,log_gdp,country_FE,migstock_x_year",90526,Interaction migstock x year trend (at year=2000)
+r6_m7,-0.004603,0.000388,0.0,-0.005363,-0.003843,welfare_index,migstock,OLS_HC1_1985_full_controls,all,1985,"age,educ,female,employed,log_gdp",4095,1985 wave with individual controls
+r6_m8,-0.0005,0.000419,0.233372,-0.001322,0.000322,welfare_index,migstock,OLS_FE_1985_1996,all,"1985,1996","age,educ,female,employed,log_gdp,country_FE,wave_FE",25659,"1985+1996 waves, country+wave FE"
+r6_m9,-0.002458,0.004886,0.614889,-0.012034,0.007118,healthcare,migstock,OLS_clustered_1990_healthcare,all,1990,log_gdp,9454,"1990 wave, healthcare outcome, no indiv controls"
+r6_m10,0.000219,0.001018,0.829849,-0.001776,0.002213,welfare_index,migstock,OLS_FE_post1990,all,"1996,2006,2016","age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo,country_FE,wave_FE",73235,Post-1990 waves (1996+2006+2016)
